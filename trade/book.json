@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-02T20:12:57",
+ "saved_at": "2026-12-02T20:18:54",
  "positions": {
   "AAPL": {
    "symbol": "AAPL",
@@ -141,6 +141,77 @@
    "sleeve": "core",
    "triggers": [],
    "stop0": 1340.0,
+   "pending": false,
+   "trimmed": false,
+   "staged": NaN
+  },
+  "PLMR": {
+   "symbol": "PLMR",
+   "shares": 47,
+   "entry": 167.9,
+   "stop": 163.3,
+   "target": 176.0,
+   "opened": "2026-12-02",
+   "horizon_days": 20,
+   "sector": "",
+   "thesis": "动量账：Palomar 收在新高 164.85 后今天再涨到 167.9；20 日相对标普 +20%，三条均线上（20 日线 159.1）。止损在突破日低点 163.42 下方（2.7%、1.0 ATR），目标 176（R 1.75）。财报约 80 天后。",
+   "invalidation": "收盘跌回 163.3；21 日相对标普回到 +10 以下；到 1R（172.5）先减半",
+   "principles": [
+    "十·强势买强势：pattern+rs",
+    "十·止损在突破日低点或 20 日线取高",
+    "十·SPY 在 20 日线上方才开进攻仓",
+    "十·到 1R 先减半"
+   ],
+   "regime": "同上",
+   "parent_id": "7af0a7a4-fb6e-4829-8d8d-cff4b33a30ec",
+   "legs": {
+    "limit": "4cd3e60e-4fb9-4bb2-9be2-061e28aeed34",
+    "stop": "72bfa210-b628-44d3-be56-f4d41949f2ae"
+   },
+   "adopted": false,
+   "stop_raised": false,
+   "sleeve": "aggressive",
+   "triggers": [
+    "pattern",
+    "rs"
+   ],
+   "stop0": 163.3,
+   "pending": true,
+   "trimmed": false,
+   "staged": NaN
+  },
+  "ROIV": {
+   "symbol": "ROIV",
+   "shares": 170,
+   "entry": 46.39,
+   "stop": 44.1,
+   "target": 50.0,
+   "opened": "2026-12-02",
+   "horizon_days": 20,
+   "sector": "",
+   "thesis": "动量账：Roivant 新高，今天 46.4 继续往上；20 日相对标普 +24.6%，三条均线上（20 日线 40.2）。止损在突破日低点 44.17 下方（5.0%、1.5 ATR），目标 50（R 1.55）。医疗板块持有 JNJ、LLY，加上它是 3 只，在上限内。",
+   "invalidation": "收盘跌回 44.1；21 日相对标普回到 +10 以下；到 1R（48.7）先减半",
+   "principles": [
+    "十·强势买强势：pattern+rs",
+    "十·止损在突破日低点或 20 日线取高",
+    "十·SPY 在 20 日线上方才开进攻仓",
+    "十·到 1R 先减半",
+    "三·同板块 ≤3"
+   ],
+   "regime": "同上",
+   "parent_id": "7eedc1d8-3e36-4950-bf5d-4fc6ee09c74e",
+   "legs": {
+    "limit": "d2816ee4-0f1f-4867-800e-d48e66f4e7b4",
+    "stop": "94d84987-7405-469c-bf3d-2f87a718ab1f"
+   },
+   "adopted": false,
+   "stop_raised": false,
+   "sleeve": "aggressive",
+   "triggers": [
+    "pattern",
+    "rs"
+   ],
+   "stop0": 44.1,
    "pending": false,
    "trimmed": false,
    "staged": NaN
