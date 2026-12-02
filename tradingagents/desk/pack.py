@@ -727,7 +727,9 @@ def format_pack(pack: TradePack, facts: dict | None = None) -> str:
             out.append(f"| {b['symbol']} | {_f(b['price'])} | {_f(b['vol_ratio'], 1)} | {_pct(b.get('rs_1m'))} | {_pct(b.get('ext_200'), 0)} "
                        f"| {'、'.join(b['triggers']) or '—'} | {_f(b['breakout_low'])} | {_f(b.get('sma20'))} |")
         out.append("四条触发（volume / catalyst / pattern / rs）至少两条才能进；`catalyst?` 只是说有分量 ≥7 的利好标题，是否算重大催化剂你来判断，并在 intent 里写明。"
-                   "止损放在突破日低点或 20 日线，二者取高、不超过 8%。拉伸不是这本账的禁忌（手册第十节）。")
+                   "止损放在突破日低点或 20 日线，二者取高、不超过 8%。拉伸不是这本账的禁忌（手册第十节）。"
+                   "表里的量比和相对标普是上一个收盘的数；风控下单时用当天的实时 K 线重算 rs（21 日跑赢标普 ≥ 10），"
+                   "离 10 很近的名字可能被拒（EXPO 2026-12-02：表里 +15.5，下单时 +9.7）。")
     else:
         out.append("- 今天没有放量创新高或突破平台的候选。")
     out.append("")

@@ -440,7 +440,7 @@ class Executor:
                     holdings=holdings, book=self.book, today=today,
                     risk_committed_today=risk_committed(today, self.log_path),
                     market_open=market_open or self.dry_run,
-                    index_vs_sma20=self.index_vs_sma20(data_day))
+                    index_vs_sma20=self.index_vs_sma20(self.closed_session()))
 
         rank = {"sell": 0, "trim": 1, "cancel_buy": 1, "raise_stop": 2, "stage_half": 2, "protect": 3, "buy": 4}
         for o in sorted(orders, key=lambda o: rank.get(str(o.get("action")), 9)):
@@ -479,8 +479,14 @@ class Executor:
         self.write_note(today)
         return self.outcomes
 
+    def closed_session(self):
+        """The last completed session. The §10 index rule reads SPY's last
+        CLOSE: 2026-12-02 the gate read today's partial bar instead."""
+        from tradingagents.live.advisor import last_completed_session
+        return last_completed_session(self.now)
+
     def index_vs_sma20(self, data_day) -> float:
-        """SPY's last close against its 20-day line (nan when unknown)."""
+        """SPY's close on ``data_day`` against its 20-day line (nan when unknown)."""
         try:
             f = self.market.facts("SPY", data_day)
             c, m = _num(f.price), _num(f.snap.sma20)

@@ -989,3 +989,13 @@ class TestReflection1118:
     def test_a_breakout_passes_above_it_and_core_is_not_affected(self, home):  # noqa: F811
         assert self._buy(gate(home, index_vs_sma20=0.005)).ok
         assert self._buy(gate(home, index_vs_sma20=-0.01), sleeve="core").ok
+
+
+class TestReflection1202:
+    def test_the_index_rule_reads_the_last_completed_close_not_todays_bar(self, home):  # noqa: F811
+        """§10 reads SPY's last close; the gate read today's partial bar (2026-12-02)."""
+        ex = executor(FakeVenue(acct()), home)
+        seen = []
+        ex.market.facts = lambda s, d, **kw: seen.append(d) or (_ for _ in ()).throw(RuntimeError())
+        ex.index_vs_sma20(ex.closed_session())
+        assert seen and seen[0] < MONDAY_OPEN.date()
