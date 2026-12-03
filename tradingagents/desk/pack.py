@@ -560,6 +560,14 @@ class Packer:
                 return o
         return None
 
+    @staticmethod
+    def _filled_then_closed(p, symbol: str, fills: list) -> bool:
+        """A pending buy that filled and was sold again before this run."""
+        opened = str(getattr(p, "opened", "") or "")
+        mine = [f for f in fills if str(f.get("symbol", "")).upper() == symbol
+                and str(f.get("filled_at", ""))[:10] >= opened]
+        return any(f.get("side") == "buy" for f in mine) and any(f.get("side") == "sell" for f in mine)
+
     def reconcile(self, account, today: date, pack: TradePack) -> None:
         """Book positions the account no longer holds were closed by the venue."""
         if account is None:
@@ -573,6 +581,12 @@ class Packer:
         pack.fills = [f for f in fills if f.get("side") == "sell"][:20]
         for s in gone:
             p = self.book.positions[s]
+            if getattr(p, "pending", False) and self._filled_then_closed(p, s, fills):
+                # PLMR 2026-12-02/03: the limit filled at 15:44 after the run and the
+                # stop fired at the next open; it was dropped as "never filled"
+                buy = [f for f in fills if f["symbol"].upper() == s and f.get("side") == "buy"][-1]
+                p.pending, p.entry = False, _num(buy.get("price"), p.entry)
+                p.shares = int(_num(buy.get("qty"), p.shares))
             if getattr(p, "pending", False):
                 # never filled: not a trade, so no closed record and no post-mortem.
                 # A pullback limit may rest a couple of sessions; after that it is

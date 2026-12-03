@@ -999,3 +999,41 @@ class TestReflection1202:
         ex.market.facts = lambda s, d, **kw: seen.append(d) or (_ for _ in ()).throw(RuntimeError())
         ex.index_vs_sma20(ex.closed_session())
         assert seen and seen[0] < MONDAY_OPEN.date()
+
+
+class TestReflection1203:
+    def test_protect_covers_only_the_shares_no_stop_leg_holds(self, home):  # noqa: F811
+        """AAPL 2026-12-03: 4 shares bought outside the desk beside a 15-share stop."""
+        shape("AAA", 100.0, drift=0.3)
+        v = FakeVenue(acct(cash=90_000, holdings=[held("AAA", 19, 100.0, 104.0)]))
+        v.resting["AAA"] = 95.0
+        v.stop_legs = lambda s: [{"id": "s-AAA", "symbol": s, "side": "sell", "type": "stop", "qty": 15}]
+        px = v.quote("AAA")
+        out = executor(v, home).run({"orders": [{"action": "protect", "symbol": "AAA",
+                                                 "stop": round(px * 0.96, 2), "target": round(px * 1.10, 2)}]})
+        assert out[0].ok and v.placed[-1][:3] == ("oco", "AAA", 4)
+
+    def test_protect_still_refuses_a_fully_covered_position(self, home):  # noqa: F811
+        shape("AAA", 100.0, drift=0.3)
+        v = FakeVenue(acct(cash=90_000, holdings=[held("AAA", 15, 100.0, 104.0)]))
+        v.resting["AAA"] = 95.0
+        v.stop_legs = lambda s: [{"id": "s-AAA", "symbol": s, "side": "sell", "type": "stop", "qty": 15}]
+        px = v.quote("AAA")
+        out = executor(v, home).run({"orders": [{"action": "protect", "symbol": "AAA",
+                                                 "stop": round(px * 0.96, 2), "target": round(px * 1.10, 2)}]})
+        assert not out[0].ok and "already has a resting stop" in out[0].reason
+
+    def test_a_pending_buy_that_filled_and_stopped_is_a_trade(self, home):  # noqa: F811
+        """PLMR: the limit filled after the run and the stop fired next morning."""
+        shape("AAA", 100.0, drift=0.6)
+        v = FakeVenue(acct(cash=100_000))
+        v.fills = [{"id": "b", "symbol": "AAA", "side": "buy", "qty": 10, "price": 100.2, "type": "limit",
+                    "filled_at": "2026-08-20T19:44:00Z"},
+                   {"id": "s", "symbol": "AAA", "side": "sell", "qty": 10, "price": 96.5, "type": "stop",
+                    "filled_at": "2026-08-21T14:00:00Z"}]
+        book = DeskBook(home / "desk" / "trade" / "book.json")
+        book.positions["AAA"] = Position("AAA", 10, 100.0, 97.0, 110.0, "2026-08-20", thesis="T", pending=True)
+        book.save()
+        pk = pack.Packer(broker=v, market=mkt(task="trade"), book=book, screen=screen_of(), now=MONDAY_OPEN).run()
+        assert pk.postmortems and pk.postmortems[0]["symbol"] == "AAA" and pk.postmortems[0]["exit"] == 96.5
+        assert pk.postmortems[0]["entry"] == 100.2

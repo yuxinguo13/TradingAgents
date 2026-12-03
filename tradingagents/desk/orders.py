@@ -726,10 +726,18 @@ class Executor:
         out = Outcome("protect", sym, v.ok, v.reason, held.get(sym, 0), price, stop, target)
         if not v.ok:
             return out
+        qty = held[sym]
         if hasattr(self.broker, "stop_leg") and self.broker.stop_leg(sym) is not None:
-            out.ok, out.reason = False, f"{sym} already has a resting stop; raise it instead"
-            return out
-        res = self.broker.protect(sym, held[sym], stop, target, dry_run=self.dry_run)
+            # 2026-12-03: 4 AAPL shares bought outside the desk sat beside a
+            # 15-share stop; protect only what no stop leg covers
+            legs = self.broker.stop_legs(sym) if hasattr(self.broker, "stop_legs") else []
+            covered = int(sum(_num(leg.get("qty"), 0.0) for leg in legs)) if legs else qty
+            if covered >= qty:
+                out.ok, out.reason = False, f"{sym} already has a resting stop; raise it instead"
+                return out
+            qty = qty - covered
+            out.shares = qty
+        res = self.broker.protect(sym, qty, stop, target, dry_run=self.dry_run)
         out.ok, out.venue = bool(res.ok), str(res.message)
         if res.ok and not self.dry_run:
             self.book.positions[sym] = Position(
