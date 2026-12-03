@@ -1,0 +1,502 @@
+{
+ "date": "2026-12-03",
+ "data_date": "2026-12-03",
+ "generated_at": "2026-12-03T21:50:59.778217",
+ "source": "/root/.tradingagents/desk/advise/my_portfolio.json",
+ "horizon": "long",
+ "total": 39034.25976455689,
+ "cash": 20309.38,
+ "cash_pct": 0.5202962762071107,
+ "lines": [
+  {
+   "symbol": "AXTI",
+   "name": "AXT, Inc.",
+   "sector": "Technology",
+   "shares": 25.0,
+   "cost": 39.6,
+   "price": 41.369998931884766,
+   "value": 1034.2499732971191,
+   "weight": 0.026495954567485307,
+   "pnl_pct": 0.04469694272436264,
+   "action": "卖出",
+   "act_shares": 25,
+   "urgent": true,
+   "reasons": [
+    "趋势已坏：价格 41.37 在 50 日和 200 日线（66.96）下方，近三月 -26%，低于 200 日线 38%"
+   ],
+   "cautions": [
+    "离止损 53.57 只有 -29.5%",
+    "政策面对该板块不利（倾向 -0.96）"
+   ],
+   "stop": 53.56700004577637,
+   "target": NaN,
+   "earnings_date": "2027-02-18",
+   "earnings_in": 77.0,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "spark": "▅▅▄▆▇▇▇██▆▅▄▄▄▅▃▂▂▃▂▁▁▁▂",
+   "page": "2026-12-03/AXTI.md",
+   "is_index": false
+  },
+  {
+   "symbol": "NVDA",
+   "name": "NVIDIA Corporation",
+   "sector": "Technology",
+   "shares": 3.0,
+   "cost": 175.62,
+   "price": 150.57000732421875,
+   "value": 451.71002197265625,
+   "weight": 0.011572142643340427,
+   "pnl_pct": -0.14263747110682867,
+   "action": "卖出",
+   "act_shares": 3,
+   "urgent": true,
+   "reasons": [
+    "趋势已坏：价格 150.57 在 50 日和 200 日线（201.46）下方，近三月 -34%，低于 200 日线 25%"
+   ],
+   "cautions": [
+    "离止损 161.17 只有 -7.0%",
+    "有利空消息 14 条，看一眼",
+    "政策面对该板块不利（倾向 -0.96）"
+   ],
+   "stop": 161.16655563354493,
+   "target": NaN,
+   "earnings_date": "2027-02-24",
+   "earnings_in": 83.0,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "spark": "▇▇▆▇▇▇▇██▇▇▆▆▆▆▆▅▄▃▂▁▂▂▂",
+   "page": "2026-12-03/NVDA.md",
+   "is_index": false
+  },
+  {
+   "symbol": "LLY",
+   "name": "Eli Lilly and Company",
+   "sector": "Healthcare",
+   "shares": 1.0,
+   "cost": 1380.0,
+   "price": 1390.949951171875,
+   "value": 1390.949951171875,
+   "weight": 0.03563408040940635,
+   "pnl_pct": 0.007934747225996297,
+   "action": "加仓",
+   "act_shares": 1,
+   "urgent": false,
+   "reasons": [
+    "趋势完好且回调到均线附近（1,348.17），仓位只占 3.6%，可以补"
+   ],
+   "cautions": [],
+   "stop": 903.5985278320313,
+   "target": 1486.03,
+   "earnings_date": "2027-02-03",
+   "earnings_in": 62.0,
+   "verdict": "趋势向上且结构完整，且贴近 52 周高点——追高的代价是止损离得远；顺势的一侧在上方，风险在于结构一旦破位就要认",
+   "spark": "▁▁▁▂▂▂▂▂▂▂▂▄▅▄▅█▇▇██▆▇▇▇",
+   "page": "2026-12-03/LLY.md",
+   "is_index": false
+  },
+  {
+   "symbol": "APLE",
+   "name": "Apple Hospitality REIT, Inc.",
+   "sector": "Real Estate",
+   "shares": 20.0,
+   "cost": 20.055,
+   "price": 20.100000381469727,
+   "value": 402.00000762939453,
+   "weight": 0.010298645601431657,
+   "pnl_pct": 0.002243848490138367,
+   "action": "加仓",
+   "act_shares": 97,
+   "urgent": false,
+   "reasons": [
+    "趋势完好且回调到均线附近（19.43），仓位只占 1.0%，可以补"
+   ],
+   "cautions": [
+    "政策面对该板块不利（倾向 -0.49）"
+   ],
+   "stop": 12.122774650573731,
+   "target": 22.2,
+   "earnings_date": "2027-02-22",
+   "earnings_in": 81.0,
+   "verdict": "趋势向上且结构完整，且贴近 52 周高点——追高的代价是止损离得远；顺势的一侧在上方，风险在于结构一旦破位就要认",
+   "spark": "▁▁▁▁▁▂▂▃▂▂▃▃▅▅▆▆▆▇▇▇▇▇▇█",
+   "page": "2026-12-03/APLE.md",
+   "is_index": false
+  },
+  {
+   "symbol": "KO",
+   "name": "The Coca-Cola Company",
+   "sector": "Consumer Defensive",
+   "shares": 15.0,
+   "cost": 96.0,
+   "price": 94.8499984741211,
+   "value": 1422.7499771118164,
+   "weight": 0.03644875003889976,
+   "pnl_pct": -0.011979182561238644,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": true,
+   "reasons": [
+    "趋势向上且结构完整，且贴近 52 周高点——追高的代价是止损离得远；顺势的一侧在上方，风险在于结构一旦破位就要认"
+   ],
+   "cautions": [
+    "有分量较重的利空标题，但价格仍在 50 日线上方，不按标题卖；读一下原文：Coca Cola FEMSA (NYSE:KOF) Stock Rating Cut to \"Hold\" at Jefferies Financial Group - MarketBeat",
+    "政策面对该板块不利（倾向 -0.96）"
+   ],
+   "stop": 66.82686932373046,
+   "target": 97.7,
+   "earnings_date": "2027-02-09",
+   "earnings_in": 68.0,
+   "verdict": "趋势向上且结构完整，且贴近 52 周高点——追高的代价是止损离得远；顺势的一侧在上方，风险在于结构一旦破位就要认",
+   "spark": "▂▂▂▂▂▂▁▁▁▂▄▅▅▅▄▆▆▆▇█▇▇▇▆",
+   "page": "2026-12-03/KO.md",
+   "is_index": false
+  },
+  {
+   "symbol": "QQQM",
+   "name": "Invesco NASDAQ 100 ETF",
+   "sector": "Unknown",
+   "shares": 15.0,
+   "cost": 298.13,
+   "price": 276.8299865722656,
+   "value": 4152.449798583984,
+   "weight": 0.10637962199437964,
+   "pnl_pct": -0.07144538767562603,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": false,
+   "reasons": [
+    "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌"
+   ],
+   "cautions": [
+    "50 日和 200 日线都失守、近三月 -6%；长线账户不按此卖，复核线在 200 日线下 20%（225.32），论点变了才走"
+   ],
+   "stop": 225.32207580566407,
+   "target": NaN,
+   "earnings_date": "",
+   "earnings_in": NaN,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "spark": "▆▅▅▅▇▇▇▇█▇▇▆▆▅▆▄▃▃▄▃▁▁▂▃",
+   "page": "2026-12-03/QQQM.md",
+   "is_index": true
+  },
+  {
+   "symbol": "BRK-B",
+   "name": "Berkshire Hathaway Inc.",
+   "sector": "Financial Services",
+   "shares": 3.0,
+   "cost": 571.83,
+   "price": 574.4600219726562,
+   "value": 1723.3800659179688,
+   "weight": 0.04415044825527338,
+   "pnl_pct": 0.004599307438672762,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": false,
+   "reasons": [
+    "趋势向上且结构完整，且贴近 52 周高点——追高的代价是止损离得远；顺势的一侧在上方，风险在于结构一旦破位就要认"
+   ],
+   "cautions": [
+    "有利空消息 1 条，看一眼",
+    "政策面对该板块不利（倾向 -0.92）"
+   ],
+   "stop": 404.4608000488281,
+   "target": 599.97,
+   "earnings_date": "2027-03-01",
+   "earnings_in": 88.0,
+   "verdict": "趋势向上且结构完整，且贴近 52 周高点——追高的代价是止损离得远；顺势的一侧在上方，风险在于结构一旦破位就要认",
+   "spark": "▁▂▂▂▁▁▁▁▁▂▃▃▄▄▄▅▇▇██▇▇▇▇",
+   "page": "2026-12-03/BRK-B.md",
+   "is_index": false
+  },
+  {
+   "symbol": "ABBV",
+   "name": "AbbVie Inc.",
+   "sector": "Healthcare",
+   "shares": 5.0,
+   "cost": 295.3,
+   "price": 285.6000061035156,
+   "value": 1428.0000305175781,
+   "weight": 0.03658324864185595,
+   "pnl_pct": -0.03284793056716695,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": false,
+   "reasons": [
+    "均线与结构互相矛盾，属于震荡；这种形态里止损容易被扫，仓位应比顺势时更小"
+   ],
+   "cautions": [],
+   "stop": 194.17249047851564,
+   "target": 295.73,
+   "earnings_date": "2027-02-03",
+   "earnings_in": 62.0,
+   "verdict": "均线与结构互相矛盾，属于震荡；这种形态里止损容易被扫，仓位应比顺势时更小",
+   "spark": "▁▁▃▃▃▃▃▃▄▅▅▆▇▇▇▇▇███▆██▇",
+   "page": "2026-12-03/ABBV.md",
+   "is_index": false
+  },
+  {
+   "symbol": "AMZN",
+   "name": "Amazon.com, Inc.",
+   "sector": "Consumer Cyclical",
+   "shares": 5.0,
+   "cost": 255.0,
+   "price": 258.7799987792969,
+   "value": 1293.8999938964844,
+   "weight": 0.03314780404959403,
+   "pnl_pct": 0.014823524624693718,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": false,
+   "reasons": [
+    "趋势向上且结构完整；顺势的一侧在上方，风险在于结构一旦破位就要认"
+   ],
+   "cautions": [
+    "政策面对该板块不利（倾向 -0.96）"
+   ],
+   "stop": 197.77759997558596,
+   "target": 267.3,
+   "earnings_date": "2027-02-04",
+   "earnings_in": 63.0,
+   "verdict": "趋势向上且结构完整；顺势的一侧在上方，风险在于结构一旦破位就要认",
+   "spark": "▅▄▃▃▄▂▂▃▅▅▅▄▅▂▃▁▇██▆▅▄▃▆",
+   "page": "2026-12-03/AMZN.md",
+   "is_index": false
+  },
+  {
+   "symbol": "JNJ",
+   "name": "Johnson & Johnson",
+   "sector": "Healthcare",
+   "shares": 4.0,
+   "cost": 271.97,
+   "price": 264.3800048828125,
+   "value": 1057.52001953125,
+   "weight": 0.027092098733520194,
+   "pnl_pct": -0.027907471843172105,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": false,
+   "reasons": [
+    "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌"
+   ],
+   "cautions": [
+    "有利空消息 1 条，看一眼"
+   ],
+   "stop": 199.6407756958008,
+   "target": NaN,
+   "earnings_date": "2027-01-26",
+   "earnings_in": 54.0,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "spark": "▆▄▄▅▅▅▅▂▂▃▁▂▃▄▆▅▆▇██▅▆▆▅",
+   "page": "2026-12-03/JNJ.md",
+   "is_index": false
+  },
+  {
+   "symbol": "MSFT",
+   "name": "Microsoft Corporation",
+   "sector": "Technology",
+   "shares": 2.0,
+   "cost": 525.0,
+   "price": 467.1099853515625,
+   "value": 934.219970703125,
+   "weight": 0.023933333854364438,
+   "pnl_pct": -0.1102666945684524,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": false,
+   "reasons": [
+    "均线与结构互相矛盾，属于震荡；这种形态里止损容易被扫，仓位应比顺势时更小"
+   ],
+   "cautions": [
+    "有利空消息 2 条，看一眼",
+    "政策面对该板块不利（倾向 -0.96）"
+   ],
+   "stop": 356.22988623046876,
+   "target": NaN,
+   "earnings_date": "2027-01-27",
+   "earnings_in": 55.0,
+   "verdict": "均线与结构互相矛盾，属于震荡；这种形态里止损容易被扫，仓位应比顺势时更小",
+   "spark": "▃▃▄▃▄▄▅▅▆▇▇▇▆▆▇▅█▇▆▅▃▃▃▁",
+   "page": "2026-12-03/MSFT.md",
+   "is_index": false
+  },
+  {
+   "symbol": "XOM",
+   "name": "ExxonMobil Holdings Corporation",
+   "sector": "Energy",
+   "shares": 5.0,
+   "cost": 175.94,
+   "price": 161.3699951171875,
+   "value": 806.8499755859375,
+   "weight": 0.020670302971098158,
+   "pnl_pct": -0.08281235013534438,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": false,
+   "reasons": [
+    "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+    "政策面对该板块有利（倾向 +0.93）"
+   ],
+   "cautions": [],
+   "stop": 124.33080151367187,
+   "target": 166.21,
+   "earnings_date": "2027-01-29",
+   "earnings_in": 57.0,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "spark": "▁▃▃▂▁▂▂▂▃▄▆▆▆█▇▇▃▃▄▄▂▁▂▂",
+   "page": "2026-12-03/XOM.md",
+   "is_index": false
+  },
+  {
+   "symbol": "GLDM",
+   "name": "SPDR Gold MiniShares",
+   "sector": "Unknown",
+   "shares": 10.0,
+   "cost": 81.375,
+   "price": 73.98999786376953,
+   "value": 739.8999786376953,
+   "weight": 0.018955143074328887,
+   "pnl_pct": -0.09075271442372312,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": false,
+   "reasons": [
+    "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌"
+   ],
+   "cautions": [
+    "50 日和 200 日线都失守、近三月 -16%；长线账户不按此卖，复核线在 200 日线下 20%（69.13），论点变了才走"
+   ],
+   "stop": 69.13171975708008,
+   "target": NaN,
+   "earnings_date": "",
+   "earnings_in": NaN,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "spark": "██▇▇▇▇▆▆▆▆▆▆▅▅▅▄▅▅▄▃▁▁▁▂",
+   "page": "2026-12-03/GLDM.md",
+   "is_index": false
+  },
+  {
+   "symbol": "KDP",
+   "name": "Keurig Dr Pepper Inc.",
+   "sector": "Consumer Defensive",
+   "shares": 20.0,
+   "cost": 37.2,
+   "price": 34.9900016784668,
+   "value": 699.8000335693359,
+   "weight": 0.017927841793089528,
+   "pnl_pct": -0.05940855703046255,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": false,
+   "reasons": [
+    "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌"
+   ],
+   "cautions": [
+    "政策面对该板块不利（倾向 -0.96）"
+   ],
+   "stop": 24.469349105834965,
+   "target": 36.04,
+   "earnings_date": "2027-02-23",
+   "earnings_in": 82.0,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "spark": "▃▂▂▂▁▂▁▁▁▂▃▅▅▆▆▇███▆▅▆▆▆",
+   "page": "2026-12-03/KDP.md",
+   "is_index": false
+  },
+  {
+   "symbol": "ASO",
+   "name": "Academy Sports and Outdoors, Inc.",
+   "sector": "Consumer Cyclical",
+   "shares": 10.0,
+   "cost": 68.69,
+   "price": 66.0199966430664,
+   "value": 660.1999664306641,
+   "weight": 0.016913346645044507,
+   "pnl_pct": -0.03887033566652487,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": false,
+   "reasons": [
+    "趋势向上且结构完整；顺势的一侧在上方，风险在于结构一旦破位就要认"
+   ],
+   "cautions": [
+    "5 天后财报（2026-12-08），持仓过财报要想清楚",
+    "政策面对该板块不利（倾向 -0.96）"
+   ],
+   "stop": 43.122874786376954,
+   "target": 77.61,
+   "earnings_date": "2026-12-08",
+   "earnings_in": 5.0,
+   "verdict": "趋势向上且结构完整；顺势的一侧在上方，风险在于结构一旦破位就要认",
+   "spark": "▁▃▃▂▂▂▂▂▃▃▄▄▅▅▅▅▇▇▇▇███▇",
+   "page": "2026-12-03/ASO.md",
+   "is_index": false
+  },
+  {
+   "symbol": "CEG",
+   "name": "Constellation Energy Corporation",
+   "sector": "Utilities",
+   "shares": 2.0,
+   "cost": 269.67,
+   "price": 263.5,
+   "value": 527.0,
+   "weight": 0.013500960519776938,
+   "pnl_pct": -0.022879816071494807,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": false,
+   "reasons": [
+    "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌"
+   ],
+   "cautions": [
+    "50 日和 200 日线都失守、近三月 -7%；长线账户不按此卖，复核线在 200 日线下 20%（220.96），论点变了才走",
+    "政策面对该板块不利（倾向 -0.49）"
+   ],
+   "stop": 220.95848773193362,
+   "target": 271.41,
+   "earnings_date": "2027-02-24",
+   "earnings_in": 83.0,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "spark": "█▇▄▃▄▄▃▄█▇▇▅▄▃▄▄▂▄▆▅▂▂▁▃",
+   "page": "2026-12-03/CEG.md",
+   "is_index": false
+  }
+ ],
+ "sector_weights": {
+  "Unknown": 0.12533476506870853,
+  "Energy": 0.020670302971098158,
+  "Consumer Defensive": 0.054376591831989285,
+  "Healthcare": 0.0993094277847825,
+  "Financial Services": 0.04415044825527338,
+  "Consumer Cyclical": 0.05006115069463854,
+  "Technology": 0.06200143106519017,
+  "Utilities": 0.013500960519776938,
+  "Real Estate": 0.010298645601431657
+ },
+ "tilt": {
+  "Consumer Cyclical": -0.9623352165725048,
+  "Industrials": -0.9723374827109267,
+  "Consumer Defensive": -0.9580712788259959,
+  "Technology": -0.9646017699115044,
+  "Basic Materials": -0.953810623556582,
+  "Real Estate": -0.48717948717948717,
+  "Utilities": -0.48717948717948717,
+  "Financial Services": -0.9212598425196851,
+  "Energy": 0.9290780141843972,
+  "Communication Services": -0.3548387096774194,
+  "Healthcare": -0.13043478260869565
+ },
+ "policy_brief": "## Policy and political backdrop\n\n### trade (111)\n- [9/bearish] Lawsuit seeks $31 billion in refunds from US for expired global tariffs - Reuters (3h ago, Reuters)\n  sectors: Consumer Cyclical-, Industrials-, Consumer Defensive-, Technology-, Basic Materials-\n- [9/bearish] Trump’s expired tariffs face lawsuit seeking $31 billion in refunds - The Seattle Times (2h ago, The Seattle Times)\n  sectors: Consumer Cyclical-, Industrials-, Consumer Defensive-, Technology-, Basic Materials-\n- [9/bearish] Trump’s Expired Tariffs Face Lawsuit for $31 Billion in Refunds - Bloomberg.com (6h ago, Bloomberg.com)\n  sectors: Consumer Cyclical-, Industrials-, Consumer Defensive-, Technology-, Basic Materials-\n- [9/bearish] Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much? - Investor's Business Daily (4h ago, Investor's Business Daily)\n  sectors: Consumer Cyclical-, Industrials-, Consumer Defensive-, Technology-, Basic Materials-\n  ... and 107 more in trade\n\n### monetary (5)\n- [8/bearish] Market Minute: A Fed rate hike for the holidays - The Real Economy Blog (11h ago, The Real Economy Blog)\n  sectors: Real Estate-, Utilities-, Technology-, Consumer Cyclical-, Financial Services?\n- [8/neutral] The Week Ahead: Fed Meeting, Broadcom Earnings - Schaeffer's Investment Research (4h ago, Schaeffer's Investment Research)\n  sectors: Financial Services?, Real Estate?, Utilities?, Technology?\n- [8/bearish] Bank of Canada Too Hawkish As Tariffs Hit, RBC’s Lascelles Says - Bloomberg.com (22h ago, Bloomberg.com)\n  sectors: Real Estate-, Utilities-, Technology-, Consumer Cyclical-, Financial Services?, Industrials-, Consumer Defensive-, Basic Materials-\n- [7/neutral] Gold price prediction: How US Fed FOMC meeting outcome will impact precious metal rates? Right time to buy now? - Livemint (31h ago, Livemint)\n  sectors: Financial Services?, Real Estate?, Utilities?, Technology?\n  ... and 1 more in monetary\n\n### geopolitical (6)\n- [7/neutral] How Congress Can Use the Funding Deadline to Constrain the Iran War - Council on Foreign Relations (7h ago, Council on Foreign Relations)\n  sectors: Energy+, Industrials+, Basic Materials+, Consumer Cyclical-\n- [7/neutral] OUTSIDE VIEW: A government shutdown won’t stop the Iran War - Herald-Zeitung (21h ago, Herald-Zeitung)\n  sectors: Energy+, Industrials?, Basic Materials+, Consumer Cyclical-, Technology-\n- [7/neutral] Democrats reluctant to risk US shutdown over Iran war funding - Gulf News (7h ago, Gulf News)\n  sectors: Energy+, Industrials+, Basic Materials+, Consumer Cyclical-\n- [7/neutral] Schumer again facing messy gov’t shutdown crisis with progressive Dems over Iran war funding - New York Post (23h ago, New York Post)\n  sectors: Energy+, Industrials+, Basic Materials+, Consumer Cyclical-\n  ... and 2 more in geopolitical\n\n### fiscal (10)\n- [6/bearish] Democrats won’t risk a Christmas government shutdown: Rep. Jason Smith | On Balance - NewsNation (18h ago, NewsNation)\n  sectors: Industrials-, Technology-\n- [6/bearish] Government Shutdown Odds—Possible Impact on Holiday Travel - Newsweek (5h ago, Newsweek)\n  sectors: Industrials-, Technology-\n- [6/bearish] Aviation groups call lawmakers to avoid third US partial government shutdown - WHTC (0h ago, WHTC)\n  sectors: Industrials-, Technology-\n- [6/bearish] Grassley Warns of Potential Government Shutdown as Funding Deadline Approaches - KSOM (5h ago, KSOM)\n  sectors: Industrials-, Technology-\n  ... and 6 more in fiscal\n\n### regulatory (1)\n- [6/neutral] Ripple Turns to SEC After CLARITY Act Stalls: 'Crypto Rules Can’t Be Torn Up' - Benzinga (2h ago, Benzinga)\n  sectors: Financial Services?\n\n_Sector effects above are directional heuristics, not modelled relationships. The sign can invert — a rate cut is bullish for duration unless it signals a recession — and a scheduled event may already be priced._",
+ "macro_read": [
+  "标普500 收 7,406，近一周 +3.1%，近一月 -2.2%，跌破 50 日线但仍在 200 日线上方",
+  "10 年期美债收益率 5.08%，较一月前 +0.12 个百分点",
+  "收益率曲线正向，10年期高于3月期 0.86 个百分点",
+  "VIX 18.5，波动平静",
+  "美元指数 105.0，近一月 +3.1%",
+  "原油 84 美元（月 -12.3%），黄金 3,759 美元（月 -4.6%）",
+  "本周最强板块：科技 +7.3%、工业 +5.7%；最弱：必需消费 -0.7%"
+ ],
+ "alerts": [
+  "需要今天处理：AXTI、NVDA、KO",
+  "两周内财报：ASO（2026-12-08）"
+ ],
+ "warnings": []
+}
