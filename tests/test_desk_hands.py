@@ -1037,3 +1037,19 @@ class TestReflection1203:
         pk = pack.Packer(broker=v, market=mkt(task="trade"), book=book, screen=screen_of(), now=MONDAY_OPEN).run()
         assert pk.postmortems and pk.postmortems[0]["symbol"] == "AAA" and pk.postmortems[0]["exit"] == 96.5
         assert pk.postmortems[0]["entry"] == 100.2
+
+
+class TestReflection1204:
+    def test_a_close_hidden_by_an_outside_rebuy_is_booked(self, home):  # noqa: F811
+        """APA: the desk's stop filled, an outside program bought the name back."""
+        shape("AAA", 100.0, drift=0.6)
+        v = FakeVenue(acct(cash=90_000, holdings=[held("AAA", 13, 96.0, 97.0)]))
+        v.fills = [{"id": "s", "symbol": "AAA", "side": "sell", "qty": 10, "price": 96.5, "type": "stop",
+                    "filled_at": "2026-08-21T19:25:00Z"},
+                   {"id": "b", "symbol": "AAA", "side": "buy", "qty": 13, "price": 96.0, "type": "limit",
+                    "filled_at": "2026-08-21T19:30:00Z"}]
+        book = DeskBook(home / "desk" / "trade" / "book.json")
+        book.positions["AAA"] = Position("AAA", 10, 100.0, 96.5, 110.0, "2026-08-10", thesis="T")
+        book.save()
+        pk = pack.Packer(broker=v, market=mkt(task="trade"), book=book, screen=screen_of(), now=MONDAY_OPEN).run()
+        assert pk.postmortems and pk.postmortems[0]["symbol"] == "AAA" and pk.postmortems[0]["exit"] == 96.5

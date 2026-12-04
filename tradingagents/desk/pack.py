@@ -568,16 +568,40 @@ class Packer:
                 and str(f.get("filled_at", ""))[:10] >= opened]
         return any(f.get("side") == "buy" for f in mine) and any(f.get("side") == "sell" for f in mine)
 
+    @staticmethod
+    def _closed_then_rebought(p, symbol: str, fills: list) -> bool:
+        """The row's whole size was sold after it opened, and a buy followed."""
+        opened = str(getattr(p, "opened", "") or "")
+        mine = [f for f in fills if str(f.get("symbol", "")).upper() == symbol
+                and str(f.get("filled_at", ""))[:10] >= opened]
+        mine.sort(key=lambda f: str(f.get("filled_at", "")))
+        for i, f in enumerate(mine):
+            if f.get("side") == "sell" and int(_num(f.get("qty"), 0)) == int(p.shares):
+                if any(g.get("side") == "buy" for g in mine[i + 1:]):
+                    # keep only fills up to the close for the exit price below
+                    fills[:] = [g for g in fills if not (str(g.get("symbol", "")).upper() == symbol
+                                                         and g in mine[i + 1:])]
+                    return True
+        return False
+
     def reconcile(self, account, today: date, pack: TradePack) -> None:
         """Book positions the account no longer holds were closed by the venue."""
         if account is None:
             return
         held = {str(h.symbol).upper(): int(_num(h.quantity, 0.0)) for h in (account.holdings or [])}
         gone = [s for s in self.book.positions if held.get(s, 0) <= 0]
+        # a row whose share count no longer matches may have been closed and the
+        # name bought again by someone else (APA 2026-12-03: stopped at 45.48,
+        # re-bought five minutes later by a program outside the desk)
+        changed = [s for s, p in self.book.positions.items() if s not in gone
+                   and not getattr(p, "pending", False) and held.get(s, 0) != int(p.shares)]
         fills = []
-        if gone and hasattr(self.broker(), "fills_since"):
+        if (gone or changed) and hasattr(self.broker(), "fills_since"):
             since = datetime.now(clock.ET) - timedelta(days=45)
             fills = self.broker().fills_since(since)
+        for s in changed:
+            if self._closed_then_rebought(self.book.positions[s], s, fills):
+                gone.append(s)
         pack.fills = [f for f in fills if f.get("side") == "sell"][:20]
         for s in gone:
             p = self.book.positions[s]
