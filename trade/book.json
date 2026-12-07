@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-04T20:17:54",
+ "saved_at": "2026-12-07T20:18:00",
  "positions": {
   "AAPL": {
    "symbol": "AAPL",
@@ -205,45 +205,10 @@
    "trimmed": false,
    "staged": NaN
   },
-  "TGTX": {
-   "symbol": "TGTX",
-   "shares": 111,
-   "entry": 70.82,
-   "stop": 68.0,
-   "target": 76.0,
-   "opened": "2026-12-03",
-   "horizon_days": 20,
-   "sector": "",
-   "thesis": "动量账：TG Therapeutics 收在新高附近，今天 70.8；20 日相对标普 +19%，三条均线上（20 日线 65.1）。止损在突破日低点 68.00（3.9%、0.8 ATR），目标 76（R 1.8）。11/17 的止损已过 10 天禁入期。",
-   "invalidation": "收盘跌回 68.0；21 日相对标普回到 +10 以下；到 1R（73.7）先减半",
-   "principles": [
-    "十·强势买强势：pattern+rs",
-    "十·止损在突破日低点或 20 日线取高",
-    "十·SPY 在 20 日线上方才开进攻仓",
-    "十·到 1R 先减半"
-   ],
-   "regime": "SPY 738.6，200 日线上方 0.9%；VIX 18.4；不是防御日",
-   "parent_id": "247aea5e-0fcd-420c-b813-bb409f474f46",
-   "legs": {
-    "limit": "2d8c78e8-907f-4aaf-b588-a860aa134e2c",
-    "stop": "f8376063-dd99-4eb5-b5fb-5d961c17bc6f"
-   },
-   "adopted": false,
-   "stop_raised": false,
-   "sleeve": "aggressive",
-   "triggers": [
-    "pattern",
-    "rs"
-   ],
-   "stop0": 68.0,
-   "pending": false,
-   "trimmed": false,
-   "staged": NaN
-  },
   "MSI": {
    "symbol": "MSI",
    "shares": 13,
-   "entry": 565.5,
+   "entry": 564.289231,
    "stop": 547.0,
    "target": 590.0,
    "opened": "2026-12-03",
@@ -271,7 +236,7 @@
     "rs"
    ],
    "stop0": 547.0,
-   "pending": true,
+   "pending": false,
    "trimmed": false,
    "staged": NaN
   }
@@ -1221,6 +1186,27 @@
    "r": -1.2846037691401662,
    "reviewed": true,
    "sleeve": "core"
+  },
+  {
+   "symbol": "TGTX",
+   "shares": 111,
+   "entry": 70.82,
+   "exit": 67.65,
+   "opened": "2026-12-03",
+   "closed": "2026-12-07",
+   "reason": "stop: 交易所触发止损",
+   "thesis": "动量账：TG Therapeutics 收在新高附近，今天 70.8；20 日相对标普 +19%，三条均线上（20 日线 65.1）。止损在突破日低点 68.00（3.9%、0.8 ATR），目标 76（R 1.8）。11/17 的止损已过 10 天禁入期。",
+   "invalidation": "收盘跌回 68.0；21 日相对标普回到 +10 以下；到 1R（73.7）先减半",
+   "principles": [
+    "十·强势买强势：pattern+rs",
+    "十·止损在突破日低点或 20 日线取高",
+    "十·SPY 在 20 日线上方才开进攻仓",
+    "十·到 1R 先减半"
+   ],
+   "pnl": -351.87,
+   "r": -1.1241134751773032,
+   "reviewed": false,
+   "sleeve": "aggressive"
   }
  ]
 }
