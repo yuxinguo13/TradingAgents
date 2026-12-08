@@ -1,0 +1,504 @@
+{
+ "date": "2026-12-08",
+ "data_date": "2026-12-08",
+ "generated_at": "2026-12-08T21:50:42.554096",
+ "source": "/root/.tradingagents/desk/advise/my_portfolio.json",
+ "horizon": "long",
+ "total": 38677.48002593994,
+ "cash": 20315.43,
+ "cash_pct": 0.5252521618878735,
+ "lines": [
+  {
+   "symbol": "AXTI",
+   "name": "AXT, Inc.",
+   "sector": "Technology",
+   "shares": 25.0,
+   "cost": 39.6,
+   "price": 33.36000061035156,
+   "value": 834.0000152587891,
+   "weight": 0.021562935710895532,
+   "pnl_pct": -0.15757574216283932,
+   "action": "卖出",
+   "act_shares": 25,
+   "urgent": true,
+   "reasons": [
+    "趋势已坏：价格 33.36 在 50 日和 200 日线（67.07）下方，近三月 -52%，低于 200 日线 50%"
+   ],
+   "cautions": [
+    "离止损 53.65 只有 -60.8%",
+    "政策面对该板块不利（倾向 -0.97）"
+   ],
+   "stop": 53.654440055847175,
+   "target": NaN,
+   "earnings_date": "2027-02-18",
+   "earnings_in": 72.0,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "spark": "▅▅▆▇▇▇█▇▅▅▄▄▄▅▃▂▂▂▂▁▁▁▂▁",
+   "page": "2026-12-08/AXTI.md",
+   "is_index": false
+  },
+  {
+   "symbol": "NVDA",
+   "name": "NVIDIA Corporation",
+   "sector": "Technology",
+   "shares": 3.0,
+   "cost": 175.62,
+   "price": 129.86000061035156,
+   "value": 389.5800018310547,
+   "weight": 0.010072528033619924,
+   "pnl_pct": -0.26056257481863365,
+   "action": "卖出",
+   "act_shares": 3,
+   "urgent": true,
+   "reasons": [
+    "趋势已坏：价格 129.86 在 50 日和 200 日线（200.62）下方，近三月 -42%，低于 200 日线 35%"
+   ],
+   "cautions": [
+    "离止损 160.50 只有 -23.6%",
+    "政策面对该板块不利（倾向 -0.97）"
+   ],
+   "stop": 160.49657662963867,
+   "target": NaN,
+   "earnings_date": "2027-02-24",
+   "earnings_in": 78.0,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "spark": "▇▆▇▇▇▇██▇▇▇▇▇▇▆▅▄▃▃▂▃▂▂▁",
+   "page": "2026-12-08/NVDA.md",
+   "is_index": false
+  },
+  {
+   "symbol": "ASO",
+   "name": "Academy Sports and Outdoors, Inc.",
+   "sector": "Consumer Cyclical",
+   "shares": 10.0,
+   "cost": 68.69,
+   "price": 60.189998626708984,
+   "value": 601.8999862670898,
+   "weight": 0.01556202694341544,
+   "pnl_pct": -0.1237443787056488,
+   "action": "减仓",
+   "act_shares": 5,
+   "urgent": true,
+   "reasons": [
+    "近两天有重大利空，且价格已在 50 日线下方：Academy Sports Q3 Profit Falls Short of Estimates, Stock Slides; Board Clears $1 Billion Buyback - BigGo Finance"
+   ],
+   "cautions": [
+    "政策面对该板块不利（倾向 -0.96）"
+   ],
+   "stop": 43.17677430725098,
+   "target": 63.88,
+   "earnings_date": "",
+   "earnings_in": NaN,
+   "verdict": "趋势向上且结构完整；顺势的一侧在上方，风险在于结构一旦破位就要认",
+   "spark": "▃▂▁▁▁▁▁▂▃▃▄▅▄▄▅▇█▇▇███▇▅",
+   "page": "2026-12-08/ASO.md",
+   "is_index": false
+  },
+  {
+   "symbol": "BRK-B",
+   "name": "Berkshire Hathaway Inc.",
+   "sector": "Financial Services",
+   "shares": 3.0,
+   "cost": 571.83,
+   "price": 577.3699951171875,
+   "value": 1732.1099853515625,
+   "weight": 0.044783423950833484,
+   "pnl_pct": 0.009688185504761027,
+   "action": "加仓",
+   "act_shares": 3,
+   "urgent": false,
+   "reasons": [
+    "趋势完好且回调到均线附近（551.80），仓位只占 4.5%，可以补"
+   ],
+   "cautions": [
+    "政策面对该板块不利（倾向 -0.95）"
+   ],
+   "stop": 405.4462801513672,
+   "target": 604.75,
+   "earnings_date": "2027-03-01",
+   "earnings_in": 83.0,
+   "verdict": "趋势向上且结构完整，且贴近 52 周高点——追高的代价是止损离得远；顺势的一侧在上方，风险在于结构一旦破位就要认",
+   "spark": "▂▂▂▁▁▁▁▂▂▃▃▄▄▄▅▇▇██▇▇▇▇▇",
+   "page": "2026-12-08/BRK-B.md",
+   "is_index": false
+  },
+  {
+   "symbol": "KO",
+   "name": "The Coca-Cola Company",
+   "sector": "Consumer Defensive",
+   "shares": 15.0,
+   "cost": 96.0,
+   "price": 97.05000305175781,
+   "value": 1455.7500457763672,
+   "weight": 0.0376381823428009,
+   "pnl_pct": 0.010937531789143806,
+   "action": "加仓",
+   "act_shares": 19,
+   "urgent": false,
+   "reasons": [
+    "趋势完好且回调到均线附近（94.55），仓位只占 3.8%，可以补"
+   ],
+   "cautions": [
+    "政策面对该板块不利（倾向 -0.95）"
+   ],
+   "stop": 67.04949588012695,
+   "target": 101.05,
+   "earnings_date": "2027-02-09",
+   "earnings_in": 63.0,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "spark": "▂▂▂▂▂▁▁▁▃▄▅▅▄▄▆▆▇▇█▇▇▇▆▇",
+   "page": "2026-12-08/KO.md",
+   "is_index": false
+  },
+  {
+   "symbol": "APLE",
+   "name": "Apple Hospitality REIT, Inc.",
+   "sector": "Real Estate",
+   "shares": 20.0,
+   "cost": 20.055,
+   "price": 20.25,
+   "value": 405.0,
+   "weight": 0.010471209596084788,
+   "pnl_pct": 0.00972326103216159,
+   "action": "加仓",
+   "act_shares": 95,
+   "urgent": false,
+   "reasons": [
+    "趋势完好且回调到均线附近（19.64），仓位只占 1.0%，可以补"
+   ],
+   "cautions": [
+    "政策面对该板块不利（倾向 -0.83）"
+   ],
+   "stop": 12.225319614410402,
+   "target": 22.46,
+   "earnings_date": "2027-02-22",
+   "earnings_in": 76.0,
+   "verdict": "趋势向上且结构完整，且贴近 52 周高点——追高的代价是止损离得远；顺势的一侧在上方，风险在于结构一旦破位就要认",
+   "spark": "▁▁▁▁▂▂▂▂▂▃▃▅▅▆▆▆█▇▇▇▇▇██",
+   "page": "2026-12-08/APLE.md",
+   "is_index": false
+  },
+  {
+   "symbol": "JNJ",
+   "name": "Johnson & Johnson",
+   "sector": "Healthcare",
+   "shares": 4.0,
+   "cost": 271.97,
+   "price": 267.8399963378906,
+   "value": 1071.3599853515625,
+   "weight": 0.027699839406109972,
+   "pnl_pct": -0.015185511865681511,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": true,
+   "reasons": [
+    "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌"
+   ],
+   "cautions": [
+    "有分量较重的利空标题，但价格仍在 50 日线上方，不按标题卖；读一下原文：Johnson & Johnson Stock (JNJ) Sinks as 2027 Guidance Disappoints - TipRanks",
+    "政策面对该板块不利（倾向 -0.51）"
+   ],
+   "stop": 199.97689324951173,
+   "target": 275.88,
+   "earnings_date": "2027-01-26",
+   "earnings_in": 49.0,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "spark": "▄▄▅▅▅▄▂▂▃▁▂▃▄▆▅▆██▇▅▆▆▄▅",
+   "page": "2026-12-08/JNJ.md",
+   "is_index": false
+  },
+  {
+   "symbol": "QQQM",
+   "name": "Invesco NASDAQ 100 ETF",
+   "sector": "Unknown",
+   "shares": 15.0,
+   "cost": 298.13,
+   "price": 267.5299987792969,
+   "value": 4012.949981689453,
+   "weight": 0.1037541737206787,
+   "pnl_pct": -0.10263979210647411,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": false,
+   "reasons": [
+    "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌"
+   ],
+   "cautions": [
+    "50 日和 200 日线都失守、近三月 -9%；长线账户不按此卖，复核线在 200 日线下 20%（225.55），论点变了才走",
+    "有利空消息 1 条，看一眼"
+   ],
+   "stop": 225.55471435546875,
+   "target": NaN,
+   "earnings_date": "",
+   "earnings_in": NaN,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "spark": "▅▅▆▇▇▇███▇▆▆▅▆▄▃▃▄▂▁▁▂▃▂",
+   "page": "2026-12-08/QQQM.md",
+   "is_index": true
+  },
+  {
+   "symbol": "ABBV",
+   "name": "AbbVie Inc.",
+   "sector": "Healthcare",
+   "shares": 5.0,
+   "cost": 295.3,
+   "price": 290.9100036621094,
+   "value": 1454.5500183105469,
+   "weight": 0.03760715582646593,
+   "pnl_pct": -0.014866225323029614,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": false,
+   "reasons": [
+    "趋势向上且结构完整，且贴近 52 周高点——追高的代价是止损离得远；顺势的一侧在上方，风险在于结构一旦破位就要认"
+   ],
+   "cautions": [
+    "政策面对该板块不利（倾向 -0.51）"
+   ],
+   "stop": 194.99492694091796,
+   "target": 307.39,
+   "earnings_date": "2027-02-03",
+   "earnings_in": 57.0,
+   "verdict": "趋势向上且结构完整，且贴近 52 周高点——追高的代价是止损离得远；顺势的一侧在上方，风险在于结构一旦破位就要认",
+   "spark": "▁▂▂▃▃▂▂▃▅▅▆▇▇▇▇▇███▆█▇▆▇",
+   "page": "2026-12-08/ABBV.md",
+   "is_index": false
+  },
+  {
+   "symbol": "LLY",
+   "name": "Eli Lilly and Company",
+   "sector": "Healthcare",
+   "shares": 1.0,
+   "cost": 1380.0,
+   "price": 1424.0999755859375,
+   "value": 1424.0999755859375,
+   "weight": 0.03681987488923353,
+   "pnl_pct": 0.03195650404778072,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": false,
+   "reasons": [
+    "趋势向上且结构完整，且贴近 52 周高点——追高的代价是止损离得远；顺势的一侧在上方，风险在于结构一旦破位就要认"
+   ],
+   "cautions": [
+    "政策面对该板块不利（倾向 -0.51）"
+   ],
+   "stop": 908.3940207519532,
+   "target": 1554.06,
+   "earnings_date": "2027-02-03",
+   "earnings_in": 57.0,
+   "verdict": "趋势向上且结构完整，且贴近 52 周高点——追高的代价是止损离得远；顺势的一侧在上方，风险在于结构一旦破位就要认",
+   "spark": "▁▁▂▂▂▂▂▂▂▃▄▅▅▆▇▇███▆▇▇▇█",
+   "page": "2026-12-08/LLY.md",
+   "is_index": false
+  },
+  {
+   "symbol": "AMZN",
+   "name": "Amazon.com, Inc.",
+   "sector": "Consumer Cyclical",
+   "shares": 5.0,
+   "cost": 255.0,
+   "price": 259.42999267578125,
+   "value": 1297.1499633789062,
+   "weight": 0.03353760282492403,
+   "pnl_pct": 0.017372520297181282,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": false,
+   "reasons": [
+    "趋势向上且结构完整；顺势的一侧在上方，风险在于结构一旦破位就要认"
+   ],
+   "cautions": [
+    "政策面对该板块不利（倾向 -0.96）"
+   ],
+   "stop": 198.3734799194336,
+   "target": 267.21,
+   "earnings_date": "2027-02-04",
+   "earnings_in": 58.0,
+   "verdict": "趋势向上且结构完整；顺势的一侧在上方，风险在于结构一旦破位就要认",
+   "spark": "▄▂▃▄▂▂▂▄▆▄▄▅▂▂▁▆█▇▅▅▃▄▆▄",
+   "page": "2026-12-08/AMZN.md",
+   "is_index": false
+  },
+  {
+   "symbol": "MSFT",
+   "name": "Microsoft Corporation",
+   "sector": "Technology",
+   "shares": 2.0,
+   "cost": 525.0,
+   "price": 476.8800048828125,
+   "value": 953.760009765625,
+   "weight": 0.0246593110286907,
+   "pnl_pct": -0.09165713355654759,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": false,
+   "reasons": [
+    "均线与结构互相矛盾，属于震荡；这种形态里止损容易被扫，仓位应比顺势时更小"
+   ],
+   "cautions": [
+    "有利空消息 2 条，看一眼",
+    "政策面对该板块不利（倾向 -0.97）"
+   ],
+   "stop": 357.0791640625,
+   "target": NaN,
+   "earnings_date": "2027-01-27",
+   "earnings_in": 50.0,
+   "verdict": "均线与结构互相矛盾，属于震荡；这种形态里止损容易被扫，仓位应比顺势时更小",
+   "spark": "▄▄▄▄▅▅▆▇██▇▇▇▇▆██▆▅▄▄▄▂▁",
+   "page": "2026-12-08/MSFT.md",
+   "is_index": false
+  },
+  {
+   "symbol": "XOM",
+   "name": "ExxonMobil Holdings Corporation",
+   "sector": "Energy",
+   "shares": 5.0,
+   "cost": 175.94,
+   "price": 162.74000549316406,
+   "value": 813.7000274658203,
+   "weight": 0.021038082804776672,
+   "pnl_pct": -0.07502554567941311,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": false,
+   "reasons": [
+    "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+    "政策面对该板块有利（倾向 +0.94）"
+   ],
+   "cautions": [],
+   "stop": 124.51822454833984,
+   "target": NaN,
+   "earnings_date": "2027-01-29",
+   "earnings_in": 52.0,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "spark": "▃▃▂▁▂▂▃▃▄▆▇▇███▃▃▄▄▂▁▂▂▂",
+   "page": "2026-12-08/XOM.md",
+   "is_index": false
+  },
+  {
+   "symbol": "GLDM",
+   "name": "SPDR Gold MiniShares",
+   "sector": "Unknown",
+   "shares": 10.0,
+   "cost": 81.375,
+   "price": 74.41000366210938,
+   "value": 744.1000366210938,
+   "weight": 0.019238586281268736,
+   "pnl_pct": -0.08559135284658215,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": false,
+   "reasons": [
+    "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌"
+   ],
+   "cautions": [
+    "50 日和 200 日线都失守、近三月 -15%；长线账户不按此卖，复核线在 200 日线下 20%（68.81），论点变了才走"
+   ],
+   "stop": 68.81403979492187,
+   "target": NaN,
+   "earnings_date": "",
+   "earnings_in": NaN,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "spark": "█▇██▇▆▆▆▆▆▆▆▅▅▄▅▆▄▃▁▁▁▂▃",
+   "page": "2026-12-08/GLDM.md",
+   "is_index": false
+  },
+  {
+   "symbol": "KDP",
+   "name": "Keurig Dr Pepper Inc.",
+   "sector": "Consumer Defensive",
+   "shares": 20.0,
+   "cost": 37.2,
+   "price": 34.59000015258789,
+   "value": 691.8000030517578,
+   "weight": 0.017886377359326053,
+   "pnl_pct": -0.07016128622075568,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": false,
+   "reasons": [
+    "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌"
+   ],
+   "cautions": [
+    "有利空消息 1 条，看一眼",
+    "政策面对该板块不利（倾向 -0.95）"
+   ],
+   "stop": 24.54191015625,
+   "target": 35.63,
+   "earnings_date": "2027-02-23",
+   "earnings_in": 77.0,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "spark": "▂▂▁▁▂▁▁▁▃▄▅▅▅▆▆▇█▇▆▅▆▅▅▅",
+   "page": "2026-12-08/KDP.md",
+   "is_index": false
+  },
+  {
+   "symbol": "CEG",
+   "name": "Constellation Energy Corporation",
+   "sector": "Utilities",
+   "shares": 2.0,
+   "cost": 269.67,
+   "price": 240.1199951171875,
+   "value": 480.239990234375,
+   "weight": 0.012416527393002103,
+   "pnl_pct": -0.10957839167431493,
+   "action": "持有",
+   "act_shares": 0,
+   "urgent": false,
+   "reasons": [
+    "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌"
+   ],
+   "cautions": [
+    "50 日和 200 日线都失守、近三月 -18%；长线账户不按此卖，复核线在 200 日线下 20%（220.38），论点变了才走",
+    "政策面对该板块不利（倾向 -0.83）"
+   ],
+   "stop": 220.38378619384767,
+   "target": NaN,
+   "earnings_date": "2027-02-24",
+   "earnings_in": 78.0,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "spark": "▇▄▃▄▄▃▄██▆▄▄▃▄▄▂▅▆▅▂▂▁▄▂",
+   "page": "2026-12-08/CEG.md",
+   "is_index": false
+  }
+ ],
+ "sector_weights": {
+  "Unknown": 0.12299276000194743,
+  "Energy": 0.021038082804776672,
+  "Consumer Defensive": 0.055524559702126955,
+  "Healthcare": 0.10212687012180942,
+  "Financial Services": 0.044783423950833484,
+  "Consumer Cyclical": 0.04909962976833947,
+  "Technology": 0.05629477477320616,
+  "Utilities": 0.012416527393002103,
+  "Real Estate": 0.010471209596084788
+ },
+ "tilt": {
+  "Consumer Cyclical": -0.9583333333333334,
+  "Industrials": -0.9776035834266518,
+  "Consumer Defensive": -0.9477806788511749,
+  "Technology": -0.9701046337817638,
+  "Basic Materials": -0.943502824858757,
+  "Real Estate": -0.8290598290598291,
+  "Utilities": -0.8290598290598291,
+  "Financial Services": -0.9481865284974094,
+  "Energy": 0.9418604651162791,
+  "Healthcare": -0.5121951219512195,
+  "Communication Services": -0.5833333333333334
+ },
+ "policy_brief": "## Policy and political backdrop\n\n### trade (99)\n- [9/bearish] Vietnam unveils plan for 86-story Trump Tower in Hanoi as it negotiates deal to reduce trade tariffs - CBS News (11h ago, CBS News)\n  sectors: Consumer Cyclical-, Industrials-, Consumer Defensive-, Technology-, Basic Materials-\n- [9/bearish] ASO: Positive comps and raised guidance meet margin pressure from freight, tariffs and value-led promotions - TradingView (4h ago, TradingView)\n  sectors: Consumer Cyclical-, Industrials-, Consumer Defensive-, Technology-, Basic Materials-\n- [8/bearish] Trump Towers Popping Up Around the World Amid Tariff Talks—List of Projects - Newsweek (1h ago, Newsweek)\n  sectors: Consumer Cyclical-, Industrials-, Consumer Defensive-, Technology-, Basic Materials-\n- [8/bearish] Trump administration moves to cut military ties with Canada as 50% auto tariffs loom - Yahoo Finance (8h ago, Yahoo Finance)\n  sectors: Consumer Cyclical-, Industrials-, Consumer Defensive-, Technology-, Basic Materials-\n  ... and 95 more in trade\n\n### monetary (42)\n- [8/bearish] Will the Fed Raise Interest Rates This Week? - Investopedia (24h ago, Investopedia)\n  sectors: Real Estate-, Utilities-, Technology-, Consumer Cyclical-, Financial Services?\n- [8/bearish] The Federal Reserve's interest rate decision is imminent! A December rate hike is all but certain, with market focus shifting to how long el (22h ago, Moomoo)\n  sectors: Real Estate-, Utilities-, Technology-, Consumer Cyclical-, Financial Services?\n- [8/neutral] Japanese Yen underperforms on disappointing domestic data, Fed decision looms - www.tmgm.com (4h ago, www.tmgm.com)\n  sectors: Financial Services?, Real Estate?, Utilities?, Technology?\n- [8/neutral] Fed Decision, Broadcom Earnings, Bitcoin's Losing Streak: 3 Charts To Watch This Week - TradingView (34h ago, TradingView)\n  sectors: Financial Services?, Real Estate?, Utilities?, Technology?\n  ... and 38 more in monetary\n\n### fiscal (39)\n- [7/bearish] When can we expect Congress to vote to avoid a government shutdown? - PhillyBurbs (7h ago, PhillyBurbs)\n  sectors: Industrials-, Technology-\n- [7/bearish] Debt Ceiling Seen Jolting US Funding Markets in Coming Year - Bloomberg.com (6h ago, Bloomberg.com)\n  sectors: Technology-, Healthcare-, Financial Services-, Consumer Cyclical-, Consumer Defensive-, Industrials-, Energy-, Utilities-, Real Estate-, Basic Materials-, Communication Services-\n- [7/bearish] From 8 Listings to 50: Ethiopia’s 10-Year Master Plan Aims to Break the 364-Day Debt Ceiling - StockMarket.et (6h ago, StockMarket.et)\n  sectors: Technology-, Healthcare-, Financial Services-, Consumer Cyclical-, Consumer Defensive-, Industrials-, Energy-, Utilities-, Real Estate-, Basic Materials-, Communication Services-\n- [7/bearish] Government Burns The Debt Ceiling & Joe Biden's Fake White House (2021) - IMDb (11h ago, IMDb)\n  sectors: Technology-, Healthcare-, Financial Services-, Consumer Cyclical-, Consumer Defensive-, Industrials-, Energy-, Utilities-, Real Estate-, Basic Materials-, Communication Services-\n  ... and 35 more in fiscal\n\n### regulatory (5)\n- [7/bearish] Antitrust M&A Snapshot | FTC And DOJ Continue M&A Transaction Investigation While UK CMA Continues Role As Key Jurisdiction In Merger Cleara (39h ago, Legal 500)\n  sectors: Technology-, Communication Services-, Consumer Cyclical-\n- [6/neutral] U.S. Senate Confirms 4 New SEC, CFTC Commissioners, Shifting Crypto Regulation to 'Two-Party Era' - BigGo Finance (22h ago, BigGo Finance)\n  sectors: Financial Services?\n- [4/neutral] SEC proposes changes to broker-dealer crypto rules - Breakingthenews.net (6h ago, Breakingthenews.net)\n  sectors: Financial Services?\n- [4/neutral] US SEC Proposes New Crypto Regulations for Broker-Dealers - UkrMedia News (5h ago, UkrMedia News)\n  sectors: Financial Services?\n  ... and 1 more in regulatory\n\n### geopolitical (2)\n- [6/neutral] China’s Trade Surplus Hits $1.16 Trillion as Goldman Sees Truce Extension - Howl.Link (7h ago, Howl.Link)\n  sectors: Energy-, Industrials-, Basic Materials-, Consumer Cyclical+\n- [5/neutral] Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown - Reuters (23h ago, Reuters)\n  sectors: Energy+, Industrials+, Basic Materials+, Consumer Cyclical-\n\n_Sector effects above are directional heuristics, not modelled relationships. The sign can invert — a rate cut is bullish for duration unless it signals a recession — and a scheduled event may already be priced._",
+ "macro_read": [
+  "标普500 收 7,257，近一周 -2.0%，近一月 -1.6%，在 200 日线下方",
+  "10 年期美债收益率 5.00%，较一月前 +0.14 个百分点",
+  "收益率曲线正向，10年期高于3月期 0.76 个百分点",
+  "VIX 21.8，波动偏高",
+  "美元指数 104.7，近一月 +2.4%",
+  "原油 82 美元（月 -9.3%），黄金 3,780 美元（月 -7.2%）",
+  "本周最强板块：医疗 +2.4%、必需消费 +1.6%；最弱：科技 -3.6%"
+ ],
+ "alerts": [
+  "需要今天处理：AXTI、NVDA、ASO、JNJ"
+ ],
+ "warnings": []
+}
