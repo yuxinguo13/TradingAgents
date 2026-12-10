@@ -165,7 +165,7 @@
  },
  "MSFT": {
   "symbol": "MSFT",
-  "fetched_at": 1796853095.2805161,
+  "fetched_at": 1796939505.2711895,
   "name": "",
   "sector": "",
   "industry": "",
@@ -665,7 +665,7 @@
  },
  "AXTI": {
   "symbol": "AXTI",
-  "fetched_at": 1796853106.7320745,
+  "fetched_at": 1796939515.9140766,
   "name": "",
   "sector": "",
   "industry": "",
@@ -1009,7 +1009,7 @@
  },
  "LLY": {
   "symbol": "LLY",
-  "fetched_at": 1796853091.9661062,
+  "fetched_at": 1796939502.0461948,
   "name": "",
   "sector": "",
   "industry": "",
@@ -1525,7 +1525,7 @@
  },
  "QQQM": {
   "symbol": "QQQM",
-  "fetched_at": 1796853081.8234172,
+  "fetched_at": 1796939491.624634,
   "name": "",
   "sector": "",
   "industry": "",
@@ -2287,7 +2287,7 @@
  },
  "GLDM": {
   "symbol": "GLDM",
-  "fetched_at": 1796853096.9598029,
+  "fetched_at": 1796939506.8520923,
   "name": "",
   "sector": "",
   "industry": "",
@@ -2328,7 +2328,7 @@
  },
  "ABBV": {
   "symbol": "ABBV",
-  "fetched_at": 1796853088.607896,
+  "fetched_at": 1796939498.2230582,
   "name": "",
   "sector": "",
   "industry": "",
@@ -2672,7 +2672,7 @@
  },
  "XOM": {
   "symbol": "XOM",
-  "fetched_at": 1796853083.5755029,
+  "fetched_at": 1796939493.1928284,
   "name": "",
   "sector": "",
   "industry": "",
@@ -3524,7 +3524,7 @@
  },
  "KDP": {
   "symbol": "KDP",
-  "fetched_at": 1796853085.2689292,
+  "fetched_at": 1796939494.8753033,
   "name": "",
   "sector": "",
   "industry": "",
@@ -3696,7 +3696,7 @@
  },
  "KO": {
   "symbol": "KO",
-  "fetched_at": 1796853087.0244792,
+  "fetched_at": 1796939496.5464575,
   "name": "",
   "sector": "",
   "industry": "",
@@ -3868,7 +3868,7 @@
  },
  "BRK-B": {
   "symbol": "BRK-B",
-  "fetched_at": 1796853090.2579832,
+  "fetched_at": 1796939500.1005948,
   "name": "",
   "sector": "",
   "industry": "",
@@ -4040,7 +4040,7 @@
  },
  "AMZN": {
   "symbol": "AMZN",
-  "fetched_at": 1796853093.5525699,
+  "fetched_at": 1796939503.492906,
   "name": "",
   "sector": "",
   "industry": "",
@@ -4204,7 +4204,7 @@
  },
  "JNJ": {
   "symbol": "JNJ",
-  "fetched_at": 1796853098.4633904,
+  "fetched_at": 1796939508.2961917,
   "name": "",
   "sector": "",
   "industry": "",
@@ -4325,7 +4325,7 @@
   "surprises": [
    {
     "when": "2027-01-26",
-    "estimate": 2.63,
+    "estimate": 2.52,
     "actual": NaN,
     "surprise_pct": NaN
    },
@@ -4376,7 +4376,7 @@
  },
  "CEG": {
   "symbol": "CEG",
-  "fetched_at": 1796853100.1061463,
+  "fetched_at": 1796939509.6912453,
   "name": "",
   "sector": "",
   "industry": "",
@@ -4497,7 +4497,7 @@
   "surprises": [
    {
     "when": "2027-02-24",
-    "estimate": 2.57,
+    "estimate": 2.44,
     "actual": NaN,
     "surprise_pct": NaN
    },
@@ -4548,7 +4548,7 @@
  },
  "ASO": {
   "symbol": "ASO",
-  "fetched_at": 1796853101.84299,
+  "fetched_at": 1796939511.2656698,
   "name": "",
   "sector": "",
   "industry": "",
@@ -4720,7 +4720,7 @@
  },
  "APLE": {
   "symbol": "APLE",
-  "fetched_at": 1796853103.3632722,
+  "fetched_at": 1796939512.7765307,
   "name": "",
   "sector": "",
   "industry": "",
@@ -4892,7 +4892,7 @@
  },
  "NVDA": {
   "symbol": "NVDA",
-  "fetched_at": 1796853105.1639664,
+  "fetched_at": 1796939514.311904,
   "name": "",
   "sector": "",
   "industry": "",
