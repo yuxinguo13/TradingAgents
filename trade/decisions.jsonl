@@ -382,3 +382,4 @@
 {"logged_at": "2026-12-10T20:20:00.453599", "kind": "decision", "date": "2026-12-10", "symbol": "JNJ", "action": "protect", "verdict": "ok", "reason": "bought by the outside program with no stop; stop 250"}
 {"logged_at": "2026-12-10T20:20:04.330650", "kind": "decision", "date": "2026-12-10", "symbol": "MSFT", "action": "protect", "verdict": "ok", "reason": "bought by the outside program with no stop; stop 422"}
 {"logged_at": "2026-12-10T20:20:08.056784", "kind": "decision", "date": "2026-12-10", "symbol": "SPY", "action": "protect", "verdict": "ok", "reason": "bought by the outside program with no stop; stop 688"}
+{"logged_at": "2026-12-10T20:20:11.616906", "kind": "decision", "date": "2026-12-10", "symbol": "TSM", "action": "protect", "verdict": "ok", "reason": "bought by the outside program with no stop; stop 303"}
