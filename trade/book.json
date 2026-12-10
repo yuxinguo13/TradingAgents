@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-10T20:12:40",
+ "saved_at": "2026-12-10T20:18:41",
  "positions": {
   "AAPL": {
    "symbol": "AAPL",
@@ -1204,7 +1204,7 @@
    ],
    "pnl": -389.3,
    "r": -1.0,
-   "reviewed": false,
+   "reviewed": true,
    "sleeve": "aggressive"
   },
   {
