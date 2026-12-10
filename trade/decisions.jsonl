@@ -384,3 +384,4 @@
 {"logged_at": "2026-12-10T20:20:08.056784", "kind": "decision", "date": "2026-12-10", "symbol": "SPY", "action": "protect", "verdict": "ok", "reason": "bought by the outside program with no stop; stop 688"}
 {"logged_at": "2026-12-10T20:20:11.616906", "kind": "decision", "date": "2026-12-10", "symbol": "TSM", "action": "protect", "verdict": "ok", "reason": "bought by the outside program with no stop; stop 303"}
 {"logged_at": "2026-12-10T20:20:16.511017", "kind": "decision", "date": "2026-12-10", "symbol": "V", "action": "protect", "verdict": "ok", "reason": "bought by the outside program with no stop; stop 420"}
+{"logged_at": "2026-12-10T20:20:20.576366", "kind": "decision", "date": "2026-12-10", "symbol": "NVDA", "action": "protect", "verdict": "refused (10.2% below the live price 126.49)", "reason": "bought by the outside program with no stop; stop 113.6"}
