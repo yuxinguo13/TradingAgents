@@ -593,8 +593,10 @@ class Packer:
         # a row whose share count no longer matches may have been closed and the
         # name bought again by someone else (APA 2026-12-03: stopped at 45.48,
         # re-bought five minutes later by a program outside the desk)
+        # (JNJ 2026-12-10: stopped and re-bought in the SAME share count, so a
+        # count check alone missed it; every held row is checked against the fills)
         changed = [s for s, p in self.book.positions.items() if s not in gone
-                   and not getattr(p, "pending", False) and held.get(s, 0) != int(p.shares)]
+                   and not getattr(p, "pending", False)]
         fills = []
         if (gone or changed) and hasattr(self.broker(), "fills_since"):
             since = datetime.now(clock.ET) - timedelta(days=45)

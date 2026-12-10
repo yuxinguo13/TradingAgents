@@ -1053,3 +1053,30 @@ class TestReflection1204:
         book.save()
         pk = pack.Packer(broker=v, market=mkt(task="trade"), book=book, screen=screen_of(), now=MONDAY_OPEN).run()
         assert pk.postmortems and pk.postmortems[0]["symbol"] == "AAA" and pk.postmortems[0]["exit"] == 96.5
+
+
+class TestReflection1210:
+    def test_a_close_hidden_by_a_same_size_rebuy_is_booked(self, home):  # noqa: F811
+        """JNJ: stopped out, then bought back in the same share count."""
+        shape("AAA", 100.0, drift=0.6)
+        v = FakeVenue(acct(cash=90_000, holdings=[held("AAA", 10, 96.0, 97.0)]))
+        v.fills = [{"id": "s", "symbol": "AAA", "side": "sell", "qty": 10, "price": 96.5, "type": "stop",
+                    "filled_at": "2026-08-21T14:58:00Z"},
+                   {"id": "b", "symbol": "AAA", "side": "buy", "qty": 10, "price": 96.0, "type": "limit",
+                    "filled_at": "2026-08-21T15:42:00Z"}]
+        book = DeskBook(home / "desk" / "trade" / "book.json")
+        book.positions["AAA"] = Position("AAA", 10, 100.0, 96.5, 110.0, "2026-08-10", thesis="T")
+        book.save()
+        pk = pack.Packer(broker=v, market=mkt(task="trade"), book=book, screen=screen_of(), now=MONDAY_OPEN).run()
+        assert pk.postmortems and pk.postmortems[0]["symbol"] == "AAA" and pk.postmortems[0]["exit"] == 96.5
+
+    def test_a_held_row_with_no_close_is_left_alone(self, home):  # noqa: F811
+        shape("AAA", 100.0, drift=0.6)
+        v = FakeVenue(acct(cash=90_000, holdings=[held("AAA", 10, 100.0, 104.0)]))
+        v.fills = [{"id": "b", "symbol": "AAA", "side": "buy", "qty": 10, "price": 100.0, "type": "limit",
+                    "filled_at": "2026-08-10T15:42:00Z"}]
+        book = DeskBook(home / "desk" / "trade" / "book.json")
+        book.positions["AAA"] = Position("AAA", 10, 100.0, 96.5, 110.0, "2026-08-10", thesis="T")
+        book.save()
+        pk = pack.Packer(broker=v, market=mkt(task="trade"), book=book, screen=screen_of(), now=MONDAY_OPEN).run()
+        assert not pk.postmortems and "AAA" in DeskBook(home / "desk" / "trade" / "book.json").positions
