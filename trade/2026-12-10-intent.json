@@ -1,0 +1,8 @@
+{"date": "2026-12-10", "note": "15:20 ET。没有简报和日报。SPY 705，−2.7%，在 200 日线下方 3.8%，防御日，不开新仓。MSI、ROIV 和接手的 JNJ、APA、GOOGL 今天止损；外来程序 10:42 ET 又买回 APA、JNJ，并新买 MSFT、NVDA（加到 90 股）、SPY、TSM（加 4 股）、V，都没有止损。NVDA 的 ATR 降到 9.6%，今天可以挂出同时满足两条规则的止损。只给没有止损的股份挂上止损，不碰别人的单。", "orders": [
+{"action": "protect", "symbol": "APA", "stop": 41.5, "target": 46.0, "reason": "外来程序买回的 134 股，没有止损；止损 41.5（4.3%、1.26 ATR），目标 46（20 日线）"},
+{"action": "protect", "symbol": "JNJ", "stop": 250.0, "target": 272.0, "reason": "外来程序买回的 7 股，没有止损；止损在 200 日线 250.1 下方（3.2%、1.44 ATR），目标 272（20 日线）"},
+{"action": "protect", "symbol": "MSFT", "stop": 422.0, "target": 470.0, "reason": "外来程序的 10 股，没有止损；止损 422（4.4%、1.18 ATR），目标 470"},
+{"action": "protect", "symbol": "NVDA", "stop": 113.6, "target": 150.0, "reason": "外来程序的 90 股，一直没有止损；ATR 降到 9.6%，止损 113.6（9.95%、1.04 ATR）两条规则都满足，目标 150（20 日线）"},
+{"action": "protect", "symbol": "SPY", "stop": 688.0, "target": 731.0, "reason": "外来程序的 9 股，没有止损；止损 688（2.4%、1.17 ATR），目标 731（20 日线）"},
+{"action": "protect", "symbol": "TSM", "stop": 303.0, "target": 363.0, "reason": "外来程序今天加的 4 股，原来 22 股的止损 315 不覆盖它们；止损 303（6.8%、1.06 ATR），目标 363"},
+{"action": "protect", "symbol": "V", "stop": 420.0, "target": 445.0, "reason": "外来程序的 6 股，没有止损；止损在 20 日线 423.7 下方（2.2%、1.15 ATR），目标 445"}]}
