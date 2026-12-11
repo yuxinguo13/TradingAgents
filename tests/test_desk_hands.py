@@ -1080,3 +1080,19 @@ class TestReflection1210:
         book.save()
         pk = pack.Packer(broker=v, market=mkt(task="trade"), book=book, screen=screen_of(), now=MONDAY_OPEN).run()
         assert not pk.postmortems and "AAA" in DeskBook(home / "desk" / "trade" / "book.json").positions
+
+
+class TestReflection1211:
+    def test_a_sell_on_the_day_a_row_opened_is_not_its_close(self, home):  # noqa: F811
+        """JNJ: stopped 09:58, re-bought 10:42 and protected (new row) the same day."""
+        shape("AAA", 100.0, drift=0.6)
+        v = FakeVenue(acct(cash=90_000, holdings=[held("AAA", 10, 96.0, 97.0)]))
+        v.fills = [{"id": "s", "symbol": "AAA", "side": "sell", "qty": 10, "price": 96.5, "type": "stop",
+                    "filled_at": "2026-08-21T14:58:00Z"},
+                   {"id": "b", "symbol": "AAA", "side": "buy", "qty": 10, "price": 96.0, "type": "limit",
+                    "filled_at": "2026-08-21T15:42:00Z"}]
+        book = DeskBook(home / "desk" / "trade" / "book.json")
+        book.positions["AAA"] = Position("AAA", 10, 96.0, 92.0, 110.0, "2026-08-21", thesis="T")
+        book.save()
+        pk = pack.Packer(broker=v, market=mkt(task="trade"), book=book, screen=screen_of(), now=MONDAY_OPEN).run()
+        assert not pk.postmortems and "AAA" in DeskBook(home / "desk" / "trade" / "book.json").positions

@@ -573,7 +573,7 @@ class Packer:
         """The row's whole size was sold after it opened, and a buy followed."""
         opened = str(getattr(p, "opened", "") or "")
         mine = [f for f in fills if str(f.get("symbol", "")).upper() == symbol
-                and str(f.get("filled_at", ""))[:10] >= opened]
+                and str(f.get("filled_at", ""))[:10] > opened]  # a sell on the day the row opened is the earlier position's (JNJ 2026-12-10)
         mine.sort(key=lambda f: str(f.get("filled_at", "")))
         for i, f in enumerate(mine):
             if f.get("side") == "sell" and int(_num(f.get("qty"), 0)) == int(p.shares):
