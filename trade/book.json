@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-11T20:19:15",
+ "saved_at": "2026-12-11T20:19:18",
  "positions": {
   "ADP": {
    "symbol": "ADP",
@@ -1399,7 +1399,7 @@
    "principles": [],
    "pnl": -423.44,
    "r": -1.8479532163742702,
-   "reviewed": false,
+   "reviewed": true,
    "sleeve": "core"
   }
  ]
