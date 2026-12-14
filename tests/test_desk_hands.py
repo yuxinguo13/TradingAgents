@@ -1096,3 +1096,22 @@ class TestReflection1211:
         book.save()
         pk = pack.Packer(broker=v, market=mkt(task="trade"), book=book, screen=screen_of(), now=MONDAY_OPEN).run()
         assert not pk.postmortems and "AAA" in DeskBook(home / "desk" / "trade" / "book.json").positions
+
+
+class TestReflection1214:
+    def test_a_rebuilt_row_does_not_borrow_a_closed_trades_record(self, home):  # noqa: F811
+        """JNJ: the 11/10 desk buy (closed 11/19) was pinned to shares bought 12/10."""
+        shape("HLD", 100.0, drift=0.3)
+        log = home / "desk" / "trade" / "decisions.jsonl"
+        log.parent.mkdir(parents=True, exist_ok=True)
+        log.write_text(json.dumps({"kind": "order", "action": "buy", "ok": True, "symbol": "HLD",
+                                   "date": "2026-08-01", "stop": 80.0, "thesis": "old"}) + "\n")
+        book = DeskBook(home / "desk" / "trade" / "book.json")
+        book.closed.append(orders.Closed("HLD", 5, 85.0, 80.0, "2026-08-01", "2026-08-05", "stop: x"))
+        book.save()
+        v = FakeVenue(acct(cash=90_000, holdings=[held("HLD", 10, 90.0, 100.0)]))
+        v.open_orders = lambda: [{"id": "s-HLD", "symbol": "HLD", "side": "sell", "type": "stop",
+                                  "stop_price": 95.0, "limit_price": float("nan"), "submitted_at": "2026-08-12T14:00"}]
+        pack.Packer(broker=v, market=mkt(task="trade"), book=book, screen=screen_of(), now=MONDAY_OPEN).run()
+        p = DeskBook(home / "desk" / "trade" / "book.json").positions["HLD"]
+        assert p.opened == "2026-08-12" and p.adopted and p.thesis != "old"

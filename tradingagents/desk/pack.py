@@ -493,6 +493,12 @@ class Packer:
                 target = round(entry * 1.10, 2) if _ok(entry) else float("nan")
             opened = str(resting[sym].get("submitted_at", ""))[:10] or today.isoformat()
             rec = last_buy_record(sym)   # the decision log remembers what the book lost
+            if rec and any(c.symbol == sym and str(c.closed) >= str(rec.get("date") or "")
+                           for c in self.book.closed):
+                # that record's trade was closed and reviewed since: these shares are
+                # someone else's (JNJ 2026-12-11: the 11/10 desk record was pinned to
+                # shares another program bought on 12/10)
+                rec = {}
             self.book.positions[sym] = Position(
                 symbol=sym, shares=int(_num(h.quantity, 0.0)), entry=entry, stop=stop, target=target,
                 opened=str(rec.get("date") or opened), adopted=not rec,
