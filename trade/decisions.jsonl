@@ -407,3 +407,4 @@
 {"logged_at": "2026-12-15T20:19:16.411404", "kind": "postmortem", "symbol": "JNJ", "date": "2026-12-15", "opened": "2026-11-10", "closed": "2026-12-10", "result": "NOT A TRADE: false close from the rebuild bug fixed 12/14 (87894e0); logged to clear the queue"}
 {"logged_at": "2026-12-15T20:19:20.047076", "kind": "postmortem", "symbol": "MSFT", "date": "2026-12-15", "result": "-1.0R on shares bought by the outside program (stop 422); -2.6% vs SPY", "q3_lesson": "Adopted positions under their long lines keep stopping"}
 {"logged_at": "2026-12-15T20:19:24.713719", "kind": "postmortem", "symbol": "V", "date": "2026-12-15", "result": "-1.0R on adopted shares (stop 420)", "q3_lesson": "same"}
+{"logged_at": "2026-12-15T20:19:28.360464", "kind": "postmortem", "symbol": "ADP", "date": "2026-12-15", "result": "-1.0R on adopted shares (stop 304), re-bought by the outside program 23 minutes later", "q3_lesson": "same"}
