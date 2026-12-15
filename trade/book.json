@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-15T20:19:28",
+ "saved_at": "2026-12-15T20:19:31",
  "positions": {
   "KO": {
    "symbol": "KO",
@@ -1423,7 +1423,7 @@
    "principles": [],
    "pnl": -38.37,
    "r": -1.024566088117492,
-   "reviewed": false,
+   "reviewed": true,
    "sleeve": "core"
   },
   {

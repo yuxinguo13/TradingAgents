@@ -408,3 +408,4 @@
 {"logged_at": "2026-12-15T20:19:20.047076", "kind": "postmortem", "symbol": "MSFT", "date": "2026-12-15", "result": "-1.0R on shares bought by the outside program (stop 422); -2.6% vs SPY", "q3_lesson": "Adopted positions under their long lines keep stopping"}
 {"logged_at": "2026-12-15T20:19:24.713719", "kind": "postmortem", "symbol": "V", "date": "2026-12-15", "result": "-1.0R on adopted shares (stop 420)", "q3_lesson": "same"}
 {"logged_at": "2026-12-15T20:19:28.360464", "kind": "postmortem", "symbol": "ADP", "date": "2026-12-15", "result": "-1.0R on adopted shares (stop 304), re-bought by the outside program 23 minutes later", "q3_lesson": "same"}
+{"logged_at": "2026-12-15T20:19:31.748360", "kind": "postmortem", "symbol": "MA", "date": "2026-12-15", "result": "-1.0R on adopted shares (stop 648), re-bought by the outside program 26 minutes later", "q3_lesson": "same"}
