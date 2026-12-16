@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-16T20:18:59",
+ "saved_at": "2026-12-16T20:19:03",
  "positions": {
   "TSM": {
    "symbol": "TSM",
@@ -1467,7 +1467,7 @@
    "principles": [],
    "pnl": -78.91,
    "r": -1.2832980972515868,
-   "reviewed": false,
+   "reviewed": true,
    "sleeve": "core"
   },
   {
