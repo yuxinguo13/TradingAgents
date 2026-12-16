@@ -1,0 +1,3 @@
+{"date": "2026-12-16", "note": "15:20 ET。没有简报和日报。SPY 697.5，在 200 日线下方 4.9%，防御日，不开新仓。止损：KO、SPY、LLY、AMZN；外来程序 11:00 ET 买回 AMZN 15 股、LLY 1 股，没有止损；KO、AAPL、MSFT、V 的买单挂着。只给没止损的股份挂止损。", "orders": [
+{"action": "protect", "symbol": "AMZN", "stop": 240.0, "target": 256.0, "reason": "外来程序买回的 15 股，没有止损；止损 240（3.9%、1.33 ATR），目标 256（50 日线）"},
+{"action": "protect", "symbol": "LLY", "stop": 1286.0, "target": 1384.0, "reason": "外来程序买回的 1 股，没有止损；止损 1,286（3.4%、1.32 ATR），目标 1,384（20 日线）"}]}
