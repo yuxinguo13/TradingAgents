@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-17T20:18:46",
+ "saved_at": "2026-12-17T20:18:59",
  "positions": {
   "TSM": {
    "symbol": "TSM",
@@ -189,6 +189,30 @@
    "sleeve": "core",
    "triggers": [],
    "stop0": 1286.0,
+   "pending": false,
+   "trimmed": false,
+   "staged": NaN
+  },
+  "KO": {
+   "symbol": "KO",
+   "shares": 20,
+   "entry": 92.3285,
+   "stop": 90.8,
+   "target": 95.2,
+   "opened": "2026-12-17",
+   "horizon_days": 30,
+   "sector": "",
+   "thesis": "外来程序的 20 股，没有止损；止损 90.8（2.3%、1.37 ATR），目标 95.2（20 日线）",
+   "invalidation": "",
+   "principles": [],
+   "regime": "",
+   "parent_id": "3174f092-d880-498a-b588-247917fcdeba",
+   "legs": {},
+   "adopted": true,
+   "stop_raised": false,
+   "sleeve": "core",
+   "triggers": [],
+   "stop0": 90.8,
    "pending": false,
    "trimmed": false,
    "staged": NaN
