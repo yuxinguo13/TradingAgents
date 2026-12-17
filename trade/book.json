@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-16T20:19:16",
+ "saved_at": "2026-12-17T20:12:59",
  "positions": {
   "TSM": {
    "symbol": "TSM",
@@ -97,32 +97,6 @@
    "trimmed": false,
    "staged": NaN
   },
-  "JNJ": {
-   "symbol": "JNJ",
-   "shares": 7,
-   "entry": 260.537143,
-   "stop": 250.0,
-   "target": 272.0,
-   "opened": "2026-12-10",
-   "horizon_days": 30,
-   "sector": "",
-   "thesis": "（记录丢失，按交易所挂单恢复；论点未知）",
-   "invalidation": "",
-   "principles": [],
-   "regime": "",
-   "parent_id": "",
-   "legs": {
-    "stop": "c6937deb-d0f7-4f1a-9f5c-d884a027c8a7"
-   },
-   "adopted": true,
-   "stop_raised": false,
-   "sleeve": "core",
-   "triggers": [],
-   "stop0": 250.0,
-   "pending": false,
-   "trimmed": false,
-   "staged": NaN
-  },
   "ADP": {
    "symbol": "ADP",
    "shares": 6,
@@ -191,30 +165,6 @@
    "sleeve": "core",
    "triggers": [],
    "stop0": 282.5,
-   "pending": false,
-   "trimmed": false,
-   "staged": NaN
-  },
-  "AMZN": {
-   "symbol": "AMZN",
-   "shares": 15,
-   "entry": 246.11,
-   "stop": 240.0,
-   "target": 256.0,
-   "opened": "2026-12-16",
-   "horizon_days": 30,
-   "sector": "",
-   "thesis": "外来程序买回的 15 股，没有止损；止损 240（3.9%、1.33 ATR），目标 256（50 日线）",
-   "invalidation": "",
-   "principles": [],
-   "regime": "",
-   "parent_id": "bf8d888f-d8aa-4bfa-bac1-605191d12292",
-   "legs": {},
-   "adopted": true,
-   "stop_raised": false,
-   "sleeve": "core",
-   "triggers": [],
-   "stop0": 240.0,
    "pending": false,
    "trimmed": false,
    "staged": NaN
@@ -1532,6 +1482,38 @@
    "pnl": -119.41,
    "r": -0.8113194048104355,
    "reviewed": true,
+   "sleeve": "core"
+  },
+  {
+   "symbol": "JNJ",
+   "shares": 7,
+   "entry": 260.537143,
+   "exit": 249.965714,
+   "opened": "2026-12-10",
+   "closed": "2026-12-17",
+   "reason": "stop: 交易所触发止损",
+   "thesis": "（记录丢失，按交易所挂单恢复；论点未知）",
+   "invalidation": "",
+   "principles": [],
+   "pnl": -74.0,
+   "r": -1.0032538231662993,
+   "reviewed": false,
+   "sleeve": "core"
+  },
+  {
+   "symbol": "AMZN",
+   "shares": 15,
+   "entry": 246.11,
+   "exit": 256.07,
+   "opened": "2026-12-16",
+   "closed": "2026-12-17",
+   "reason": "target: 交易所触发止盈",
+   "thesis": "外来程序买回的 15 股，没有止损；止损 240（3.9%、1.33 ATR），目标 256（50 日线）",
+   "invalidation": "",
+   "principles": [],
+   "pnl": 149.4,
+   "r": 1.630114566284772,
+   "reviewed": false,
    "sleeve": "core"
   }
  ]
