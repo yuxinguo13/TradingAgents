@@ -1,0 +1,763 @@
+{
+ "date": "2026-12-23",
+ "data_date": "2026-12-22",
+ "generated_at": "2026-12-23T20:12:50.811878",
+ "equity": 97033.35,
+ "last_equity": 96539.47,
+ "cash": 65480.21,
+ "market_open": true,
+ "held": [
+  {
+   "symbol": "APA",
+   "shares": 142,
+   "avg_cost": 40.3,
+   "price": 41.455,
+   "value": 5886.61,
+   "pnl_pct": 0.02866004962779156,
+   "stop": 37.5,
+   "target": 43.0,
+   "r_now": 0.4125000000000008,
+   "opened": "2026-12-14",
+   "days_left": 21,
+   "protected": true,
+   "in_book": true,
+   "thesis": "外来程序的 142 股，没有止损；实时 ATR 4.21%，止损 37.5（5.7%、1.35 ATR），目标 43",
+   "invalidation": "",
+   "earnings_in": 63.0,
+   "verdict": "均线与结构互相矛盾，属于震荡；这种形态里止损容易被扫，仓位应比顺势时更小",
+   "sleeve": "core",
+   "news": [
+    {
+     "ticker": "APA",
+     "title": "APA (NASDAQ:APA) Rating Lowered to Hold at Zacks Research - MarketBeat",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTkhLYWlTTXhoZEhkaC00S2dMOENTa0U0UHNxeUEyMVljV0ZobWdieG81NjJteUxLUEtlbEwxOFdRQ3B3Wk81RGplQnRIa3A1X001TkJHT0xaREhyOG9fbndIZjZjaUZ2bkh5NkIzcldnMUNPUlhaS1QySlhYOGwzLUNPSUYtQU9ydXJGc2ZTYURXY3N5OFFvVngteU53dXlFWEJManB4SFlkanc3WkhXWVUtTlVWS1FV?oc=5",
+     "source": "MarketBeat",
+     "published": "2026-12-23T12:23:15+00:00",
+     "materiality": 8,
+     "lean": "neutral",
+     "fingerprint": "729914e59fc4fa2b"
+    },
+    {
+     "ticker": "APA",
+     "title": "US and Asian stock markets decline - Apa.az",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1ejZDdWVnejUtMWdqZFdmS2VpZ3FOSGZPbnltVTdjbWU4d1JuRXZyUmZmUXBhWk5EWVZYWnNUVC1Dd0REQ1I3OUtfQWtid1hJbWRjNkJMcEI1UVY3ZDU0eWZ0VFlEc1pLNXl3WV9tb3ZFUkNC?oc=5",
+     "source": "Apa.az",
+     "published": "2026-12-23T04:48:00+00:00",
+     "materiality": 0,
+     "lean": "neutral",
+     "fingerprint": "1607b9633641b1f0"
+    },
+    {
+     "ticker": "APA",
+     "title": "APA Corporation Market Cap – BOATS:APA - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wZjg2MmVDYThXc0NmcU5VSUJXQTM5SVFxZkRocnl3T3BxSkFRZVVFTzZJaEVMa3ZxUllpcDFOWFZHeFVRekVyTG12UkJxRUN0aG1lczZpNFd5a2FJUXpfTWFjQ2NMTXVEa3p5cDM3bXFEdm0wbFc4?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-22T13:18:24+00:00",
+     "materiality": 0,
+     "lean": "neutral",
+     "fingerprint": "6353e528546bb3a0"
+    }
+   ]
+  },
+  {
+   "symbol": "JPM",
+   "shares": 7,
+   "avg_cost": 294.04,
+   "price": 309.105,
+   "value": 2163.735,
+   "pnl_pct": 0.051234525914841456,
+   "stop": 294.0,
+   "target": 315.0,
+   "r_now": 1.3054592720970513,
+   "opened": "2026-12-15",
+   "days_left": 22,
+   "protected": true,
+   "in_book": true,
+   "thesis": "外来程序的 7 股，没有止损；止损 282.5（3.4%、1.37 ATR），目标 315（20 日线）",
+   "invalidation": "",
+   "earnings_in": 22.0,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "sleeve": "core",
+   "news": [
+    {
+     "ticker": "JPM",
+     "title": "All 6 Big Bank Stocks Are Losing in a Winning Year for the S&P 500 - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOODhHN3hsalY0c0tvTUdxU09GaXJBT01lbjVnVU85WUZYLXFYaDV0Nzl1dUdmZFpOR3ZRMTZ6TlltaWZiRC1va1EzdW02dDF5R1NFbmdodEYwSHlwdS0xUm8tOEYzYUsyWTU5T2h1S21iLW9tWUtQOW1zUnltYU9UVE9FNEtVYS1ib2c3YmY2c0VFV1E?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-23T16:42:49+00:00",
+     "materiality": 0,
+     "lean": "neutral",
+     "fingerprint": "df4036b70d7f2e0c"
+    },
+    {
+     "ticker": "JPM",
+     "title": "All 6 Big Bank Stocks Are Losing in a Winning Year for the S&P 500 - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRzZ1cHpFOFBFSzJBLWZKbWVCeTNzMllwdGR6bmY4d1BxZ1ZzaDBtRW1MRnFSdV9lUklOOTJRcE5WQnRyc25WMlJPMmNkNzV0Y0ttSk1kd0FzaWZ1XzF4MC1OWVZkRmh1OVoxUGU4elQ1c1UzdTg1Y2JBVFk0dUpMMUFXVjhBRVhST0E4RGN1STcydko0MHdvR3lhNTNKclNNc0tKUVlUbzEyNXdhNGc?oc=5",
+     "source": "24/7 Wall St.",
+     "published": "2026-12-23T16:42:00+00:00",
+     "materiality": 0,
+     "lean": "neutral",
+     "fingerprint": "e594d49d823a6187"
+    },
+    {
+     "ticker": "JPM",
+     "title": "JPMorgan's death cross arrives just as shares bounce (JPM) - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV2REVWpjUU9LSjFuYzRBRDc4YkxxTGwyVGpiR2twUHZ3dlc1LTRuSlpVdklWUm1jVVVBTm12SkMwc0xxbG5RVHZnbkpaQjQ0ejVmOEFhYzlaU2xRV3NQenJicS14bldtQUNINUZlTjE2ZzJjWW1WWGZHdy11ZzUxUzQwLWpsV19ydVpmQ2ozTy1JWlk?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-23T15:25:06+00:00",
+     "materiality": 0,
+     "lean": "neutral",
+     "fingerprint": "9594274e97c451fe"
+    },
+    {
+     "ticker": "JPM",
+     "title": "JPMorgan Expands Kinexys in Japan: Will Payment Revenues Rise? - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWJLa01NWVVIQTQzNS1XZkZRVW1kV0JlUmZ4ajRwQTNtaXVlYjNaektCeFZHWWxfUHJ3d0EzUWdUWGdVRFdzZmVIRzgwOHpZaE54Z2pLWU5lRHplOWE2bzBhZnhCY0ZwY01SRmt4Sjl0VTVSRzBqSXN4Um5MUHRCMkxIdHMwX2ZrOEFkamVMY0RmenJCLWdYRDRCelpyUkd0WXc2bV9ZaFFtZzcxOEdVUUJwVDB3WTg?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-23T14:55:00+00:00",
+     "materiality": 0,
+     "lean": "neutral",
+     "fingerprint": "d6e88910609e1576"
+    }
+   ]
+  },
+  {
+   "symbol": "KO",
+   "shares": 20,
+   "avg_cost": 92.3285,
+   "price": 93.495,
+   "value": 1869.9,
+   "pnl_pct": 0.012634235366111302,
+   "stop": 90.8,
+   "target": 95.2,
+   "r_now": 0.7631665031076172,
+   "opened": "2026-12-17",
+   "days_left": 24,
+   "protected": true,
+   "in_book": true,
+   "thesis": "外来程序的 20 股，没有止损；止损 90.8（2.3%、1.37 ATR），目标 95.2（20 日线）",
+   "invalidation": "",
+   "earnings_in": 48.0,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "sleeve": "core",
+   "news": []
+  },
+  {
+   "symbol": "NVDA",
+   "shares": 90,
+   "avg_cost": 129.363222,
+   "price": 139.8198,
+   "value": 12583.782,
+   "pnl_pct": 0.08083114998480778,
+   "stop": 115.62,
+   "target": 150.0,
+   "r_now": 0.7608534592543129,
+   "opened": "2026-12-11",
+   "days_left": 18,
+   "protected": true,
+   "in_book": true,
+   "thesis": "90 股一直没有止损；ATR 9.9%，止损 115.62 离现价约 9.95%、1.005 ATR，正好在两条规则之间，目标 150",
+   "invalidation": "",
+   "earnings_in": 63.0,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "sleeve": "core",
+   "news": [
+    {
+     "ticker": "NVDA",
+     "title": "Prediction: Nvidia Stock Will Skyrocket in 2027 Thanks to This Incredible News From Micron CEO Sanjay Mehrotra - The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYVgzMnZYdTBJdzBGSHhVR1Z6dXVVckZMLUtYYmNtU2puZXpydG1pbUFxV0ZORkVDSjdDQWRwZXRlNndHUU85WlZyR3Ntd0E4V3ZnUHkzUXpjNVg5dkJ4N0lxN1B3TGRNQlkxTWFnbkQxNDRISXVUbjBZM05zM3V6bHQyM3RuYkhEM2otWmRVYkdTb3ltZ0RqMl90VGt1U1I3Uk1VMTFvOGtwdkpfYkVyeVFsZndUMEVSUWdKdGt3eHJXc3VlTHlrMTlfYXNQa0hpLVBFNmRCakplMHpkdFpaN2JLYUllRk0?oc=5",
+     "source": "The Motley Fool",
+     "published": "2026-12-23T17:02:01+00:00",
+     "materiality": 7,
+     "lean": "neutral",
+     "fingerprint": "66f9b587d1cde751"
+    },
+    {
+     "ticker": "NVDA",
+     "title": "Nvidia CEO sends clear message to stock investors on comeback - TheStreet",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVExaDNPc0JwbXlWSFliUVJ4RTVSSXNjQ0dXOU9UWWF6MTZvRWtXcGdDR19PVHBUU3NoVE1DNVlzQ0JMeTI4LVp1TTJBU0xXVUtPRjNJb3JJaTRfbkMyZFVpT1c5SnNvZ3loUEg5UHNiNG5RYnIwclBmaTFwWkJ0X3hQLWJYVm82OGJHU0trOERWQm5IV0hz?oc=5",
+     "source": "TheStreet",
+     "published": "2026-12-23T16:17:00+00:00",
+     "materiality": 7,
+     "lean": "neutral",
+     "fingerprint": "cb915a6453009a04"
+    },
+    {
+     "ticker": "NVDA",
+     "title": "Nvidia stock closes lower after company opens probe into CEO Jensen Huang - ABC News - Breaking News, Latest News and Videos",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGdCVXFUbVFHRGZpeE1wVjZ1ekhMRHh0aVZmSG5sZTl6Q1dSeUVwTFBsQ09iTlVHNURTT3M4b2ttTGRqU0xWQTlUcld5dG55Zlh6ay11NFY2VGQ0djc2NWliS1RSYnVqYWRyajRUZ0YtWWtVaDRxcHNJcjlCUGw3bGFFWDgyT2J5M2d3aGNtYldaZXpDTWdJdm9aTDPSAaIBQVVfeXFMT0Z3cEdFWWhNemxyYVlQWFJEQm8tYllLbm1MTzFZektNR0RKczg3b2U1NXNfVkYxWklzQUR6bHVqQ1IyaU9KWnZER3VLUlRITnFaU3VhRTR6alp4dUhOeXFKM3BUZG1XeTQ5WFBRUGtBYlBRY3F6dzhYSkZNX3RuUFZKS2RHN1Z5MlNsTjdKelk5Q2RmT1hwT2hqU1h5LS1kQzh3?oc=5",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "published": "2026-12-23T14:15:26+00:00",
+     "materiality": 7,
+     "lean": "bearish",
+     "fingerprint": "6830fed3f52a83cf"
+    },
+    {
+     "ticker": "NVDA",
+     "title": "Donald Trump's Investment Team Bought Nvidia Stock at Least 29 Times This Year Ahead of the President's Intervention to Get Jensen Huang Reinstated as CEO - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQblpiSmY1Z05ZZ21mMFF3WEY3clQtbjNEUlB2OWd3cG95Z09nMC1ud0hEQmN2azdZOG45dEVCYzNEZlRDTkx0QkJqUnlvOVg4ZHg5ekVpMUZCdnQtaDFST3NmV3NzbENvbEFGOXFlSmFpV29nVEw1M091UjFYZE50R2RSaWg0Z1RyVEZ6TnctelVIckJFZ3lDaEZlNzJjekhHMExB?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-23T09:26:02+00:00",
+     "materiality": 7,
+     "lean": "neutral",
+     "fingerprint": "e1437439983c530a"
+    }
+   ]
+  },
+  {
+   "symbol": "TSM",
+   "shares": 26,
+   "avg_cost": 338.547692,
+   "price": 348.0429,
+   "value": 9049.1154,
+   "pnl_pct": 0.02804688445490866,
+   "stop": 303.0,
+   "target": 363.0,
+   "r_now": 0.26711180011349245,
+   "opened": "2026-12-10",
+   "days_left": 17,
+   "protected": true,
+   "in_book": true,
+   "thesis": "外来程序今天加的 4 股，原来 22 股的止损 315 不覆盖它们；止损 303（6.8%、1.06 ATR），目标 363",
+   "invalidation": "",
+   "earnings_in": 22.0,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "sleeve": "core",
+   "news": [
+    {
+     "ticker": "TSM",
+     "title": "Promising Manufacturing Stocks To Follow Now - December 23rd - MarketBeat",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUW56a00tOHFUYjZtRE1RYVJLclRuRE1YaFBvZTR3LUNkQnY0cUIzVGZ4X1RWYk1DU0RpdHg2THZQcUh1Q01zOUZyU0JzQXpMS25VQUExejd6WXJ6bzNjSW5zZWpMaGJ4cVFhcDRtV2xzekhkY0NINTVnNk9PLTRPb25uRkxGWkZLQ1dqUG1hVlpZeTZWRlBMclJPdHQ2RmNuTnppYnhweUc0QVdjSFdSQXR6RXlIZVBV?oc=5",
+     "source": "MarketBeat",
+     "published": "2026-12-23T18:14:49+00:00",
+     "materiality": 8,
+     "lean": "neutral",
+     "fingerprint": "9f88357c35478924"
+    },
+    {
+     "ticker": "TSM",
+     "title": "Taiwan Semiconductor Manufacturing (NYSE:TSM) VP Kuo-Chin Hsu Purchases 300 Shares of Stock - MarketBeat",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPN0w2MGJZQkdtYVcxYTlOSWRqSnBYZ3NWWTRwWnVLNU5fQ2MzUW54b2RpWl9lTnNRWS1HR2pPa1AwZ1JOeUxvYXh6SFJ1NEh0M2NFaGloV1YyQnhXUDBYcENxNVRnaHZ1blBLVmZSaWVJbGNxMFJwbmdpTWdIdHBrZExDaXBWaVlaa3AwZ3pjOHEtd0ItdHZ5RW1WZjREcUJ5Wk5vb29uVkVjZTRWcTJnSDVfWGNxNFROdHRpVzFlc3Nxd2t5bEswSkY0eHUyUlZaempqQjl2VUpSZHFmaVJIUC05NkVwUQ?oc=5",
+     "source": "MarketBeat",
+     "published": "2026-12-23T12:24:58+00:00",
+     "materiality": 2,
+     "lean": "neutral",
+     "fingerprint": "dbd95702d69203c2"
+    },
+    {
+     "ticker": "TSM",
+     "title": "Taiwan Semiconductor: The 'Silicon Central Bank' Correction; A Rare Entry Point (NYSE:TSM) - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOTItYUlEVlk2TGJHdTBpQXh5UUxkSXliRDdqVXVla3d4X3FJclBpX2lvbWpHM2paWGN2NGxQZ0JyazlGODNWQlF3SFFyNE5GbUJWcGtHVnhLSmx3eS1TdDdvM1hDb0p0VDBFcDNoX2htOUZMV1o4dGxzclBFaW5sLUhVOXZNb1hVMGk3UHFsUUM0X0s0MExxVGVFUW00aDZnTVllTkpQak5NSGkwbGFn?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-23T17:31:30+00:00",
+     "materiality": 0,
+     "lean": "neutral",
+     "fingerprint": "6a0cfdbe581cbe97"
+    },
+    {
+     "ticker": "TSM",
+     "title": "SK Hynix Stock Holds Near 1.18 Million Won After a 5.2% Drop, While Taiwan Falls 3.6% - FinanceFeeds",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSlJHYm0td0FGSVhoME41azV4SE5WWmNlYVlGa29YMTVFRnd4M19JN2ViNFZMTElBMlNuYXpnS3dCQkMxQTRqZ3ljaVBaQjYwQU9Pb3ZFVjlDcXhYWHJTcFVoSXliSkIwMDl2TFdTbm5lSlNlcGVvakd3NVpMczNnc0x3M3hIOGxhZE5pSjJWTEJGM0RUZzBiUlJfc0F0Y29JUGpralM0dU5lSE1D?oc=5",
+     "source": "FinanceFeeds",
+     "published": "2026-12-23T17:21:57+00:00",
+     "materiality": 0,
+     "lean": "bearish",
+     "fingerprint": "2ca20daf60de3758"
+    }
+   ]
+  }
+ ],
+ "postmortems": [],
+ "fills": [
+  {
+   "id": "a832669e-0f99-4046-9922-0a9c1bd661ec",
+   "symbol": "ABBV",
+   "side": "sell",
+   "qty": 17.0,
+   "price": 298.752941,
+   "type": "limit",
+   "filled_at": "2026-11-12 14:33:07.740109+00:00"
+  },
+  {
+   "id": "b605faf0-7f70-4201-b28e-b1fad913b391",
+   "symbol": "ASO",
+   "side": "sell",
+   "qty": 113.0,
+   "price": 67.44,
+   "type": "stop",
+   "filled_at": "2026-11-12 19:00:17.615497+00:00"
+  },
+  {
+   "id": "ee445848-996d-4ee8-9160-2759a4f51ca3",
+   "symbol": "TGTX",
+   "side": "sell",
+   "qty": 124.0,
+   "price": 62.269839,
+   "type": "stop",
+   "filled_at": "2026-11-17 14:33:24.772232+00:00"
+  },
+  {
+   "id": "f3a10d6c-2bf7-4960-a84f-614cdf458c32",
+   "symbol": "RXO",
+   "side": "sell",
+   "qty": 355.0,
+   "price": 28.64,
+   "type": "market",
+   "filled_at": "2026-11-17 20:18:27.357938+00:00"
+  },
+  {
+   "id": "cfc903cb-f841-4356-9e87-e7a329e46708",
+   "symbol": "TW",
+   "side": "sell",
+   "qty": 61.0,
+   "price": 128.325738,
+   "type": "stop",
+   "filled_at": "2026-11-18 14:33:48.134189+00:00"
+  },
+  {
+   "id": "7fabd58d-6b2f-4d82-9e63-ed011276f566",
+   "symbol": "ABBV",
+   "side": "sell",
+   "qty": 18.0,
+   "price": 289.09,
+   "type": "stop",
+   "filled_at": "2026-11-18 15:15:06.368388+00:00"
+  },
+  {
+   "id": "2e8c95ab-7fe6-4c22-939a-7d00790ae683",
+   "symbol": "JNJ",
+   "side": "sell",
+   "qty": 35.0,
+   "price": 269.583714,
+   "type": "stop",
+   "filled_at": "2026-11-19 14:32:56.718483+00:00"
+  },
+  {
+   "id": "da84c591-a425-4de6-a901-993361f83d07",
+   "symbol": "CBC",
+   "side": "sell",
+   "qty": 208.0,
+   "price": 37.12,
+   "type": "stop",
+   "filled_at": "2026-11-19 17:06:27.409121+00:00"
+  },
+  {
+   "id": "79089b34-d109-4462-89a0-1e6f3bcc5318",
+   "symbol": "APLE",
+   "side": "sell",
+   "qty": 400.0,
+   "price": 18.99,
+   "type": "stop",
+   "filled_at": "2026-11-19 17:13:32.235167+00:00"
+  },
+  {
+   "id": "72bfa210-b628-44d3-be56-f4d41949f2ae",
+   "symbol": "PLMR",
+   "side": "sell",
+   "qty": 47.0,
+   "price": 163.249149,
+   "type": "stop",
+   "filled_at": "2026-12-03 14:41:07.730719+00:00"
+  },
+  {
+   "id": "a10c0a52-eff6-41f5-a4a7-043b80d8f3a9",
+   "symbol": "APA",
+   "side": "sell",
+   "qty": 123.0,
+   "price": 45.484553,
+   "type": "stop",
+   "filled_at": "2026-12-03 20:25:53.847298+00:00"
+  },
+  {
+   "id": "f8376063-dd99-4eb5-b5fb-5d961c17bc6f",
+   "symbol": "TGTX",
+   "side": "sell",
+   "qty": 111.0,
+   "price": 67.65,
+   "type": "stop",
+   "filled_at": "2026-12-07 16:00:16.622987+00:00"
+  },
+  {
+   "id": "daeee172-067a-4d23-865d-f52f6a0e66f4",
+   "symbol": "MSI",
+   "side": "sell",
+   "qty": 13.0,
+   "price": 548.842308,
+   "type": "stop",
+   "filled_at": "2026-12-10 14:34:09.895654+00:00"
+  },
+  {
+   "id": "db8e6d47-90a8-41ca-aaf7-bfedd1b71b51",
+   "symbol": "JNJ",
+   "side": "sell",
+   "qty": 7.0,
+   "price": 260.505715,
+   "type": "stop",
+   "filled_at": "2026-12-10 14:58:16.030909+00:00"
+  },
+  {
+   "id": "e869c528-3773-464c-9f78-db6c8fd05eec",
+   "symbol": "APA",
+   "side": "sell",
+   "qty": 130.0,
+   "price": 43.469231,
+   "type": "stop",
+   "filled_at": "2026-12-10 15:29:52.047587+00:00"
+  },
+  {
+   "id": "94d84987-7405-469c-bf3d-2f87a718ab1f",
+   "symbol": "ROIV",
+   "side": "sell",
+   "qty": 170.0,
+   "price": 44.1,
+   "type": "stop",
+   "filled_at": "2026-12-10 17:17:08.748974+00:00"
+  },
+  {
+   "id": "fb6ffef4-c96b-4882-a997-9f11970495ba",
+   "symbol": "GOOGL",
+   "side": "sell",
+   "qty": 27.0,
+   "price": 272.061481,
+   "type": "stop",
+   "filled_at": "2026-12-10 18:15:37.706610+00:00"
+  },
+  {
+   "id": "860d67c3-7e1b-44d6-8b39-6dc5bb1a17dc",
+   "symbol": "AAPL",
+   "side": "sell",
+   "qty": 15.0,
+   "price": 341.165333,
+   "type": "stop",
+   "filled_at": "2026-12-10 20:59:12.175778+00:00"
+  },
+  {
+   "id": "beb252c2-b0a0-44ea-b373-357d9d7da3eb",
+   "symbol": "APA",
+   "side": "sell",
+   "qty": 134.0,
+   "price": 40.05,
+   "type": "stop",
+   "filled_at": "2026-12-11 14:32:17.864125+00:00"
+  },
+  {
+   "id": "655ff6eb-a4e4-4eed-9355-48ae84c09e3c",
+   "symbol": "JPM",
+   "side": "sell",
+   "qty": 9.0,
+   "price": 302.76,
+   "type": "stop",
+   "filled_at": "2026-12-11 14:33:00.601679+00:00"
+  }
+ ],
+ "candidates": [
+  {
+   "symbol": "BH-A",
+   "sector": "Consumer Cyclical",
+   "price": 2126.909912109375,
+   "change_pct": -0.047505845789244106,
+   "ret_1m": 0.17862425697777806,
+   "ret_3m": 0.21599552339293093,
+   "rsi": 59.448644074334034,
+   "vol_ratio": 0.24434798471638092,
+   "atr_pct": 0.04652632897352745,
+   "sma20": 1993.0240051269532,
+   "sma50": 1919.858798828125,
+   "sma200": 1803.7907489013671,
+   "ext_200": 0.1791333963791586,
+   "support": 1876.5,
+   "resistance": 2198.0,
+   "entry": 1993.02,
+   "stop": 1857.73,
+   "target": 2139.44,
+   "r": 1.0822677211915153,
+   "earnings_date": "",
+   "earnings_in": NaN,
+   "ref_score": 49.2,
+   "verdict": "趋势向上且结构完整；顺势的一侧在上方，风险在于结构一旦破位就要认",
+   "spark": "▁▁▃▃▃▄▇▆▄▄▄▂▁▂▃▃▃▃▄▅▅▆▆█",
+   "news": [
+    {
+     "ticker": "BH-A",
+     "title": "Sardar Biglari boosts stake in company with $6.5M stock purchase - The Business Journals",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlhZa3F1cklVUk54MFBfNjRTQWFNSzhOVlRJcEF0RktkekJxRkI1Wk5JOGJWYk5IVUVmOW1SVGJlOGhlUVlONTZhVWRWbVZrYXpxc1NLTVlaVHhGbTB1MVQ3WUZlSnBSSlA4N3pCYTkyWXJ1c2lIelBDeGM1aTdtcWFqbFhYVW9tR2MwU0V4bGotSUhSSUU5VmQ5QlE?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-23T16:44:00+00:00",
+     "materiality": 0,
+     "lean": "neutral",
+     "fingerprint": "53b201388563370c"
+    },
+    {
+     "ticker": "BH-A",
+     "title": "Biglari Holdings (BH) Falls 3.8%, GF Score 59/100 - GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYWhsUFItRC1rM1kxM0xNVDlRVjNMeDdPSFliSm5LODV1WnEyLTIwaVZ2a1RlNVBwV2tyZi1Xa0NESmRkUUl1a1A4b2tVRmtYRVNwZUMyRlRRQzhKSGxIVTVPWG1YTDBNX3g5SVhhekZTeVpzbjFBOWNrdWJ1VDhSM1FNTy0wV3I1T2c?oc=5",
+     "source": "GuruFocus",
+     "published": "2026-12-23T00:31:10+00:00",
+     "materiality": 0,
+     "lean": "bearish",
+     "fingerprint": "16c4b4d35d3bb47c"
+    }
+   ],
+   "source": "screen",
+   "screen_rank": 2
+  },
+  {
+   "symbol": "SHEL",
+   "sector": "Energy",
+   "price": 97.51000213623047,
+   "change_pct": 0.023404737463306402,
+   "ret_1m": 0.04199615546354485,
+   "ret_3m": 0.030175572256354588,
+   "rsi": 54.46886567122943,
+   "vol_ratio": 1.165802990029769,
+   "atr_pct": 0.020579569513124774,
+   "sma20": 95.49099998474121,
+   "sma50": 98.84612106323242,
+   "sma200": 90.38036052703858,
+   "ext_200": 0.07888485471419382,
+   "support": 95.52679526906012,
+   "resistance": 98.36908741748083,
+   "entry": 95.49,
+   "stop": 93.52,
+   "target": 98.35,
+   "r": 1.4517766497461935,
+   "earnings_date": "2027-02-04",
+   "earnings_in": 43.0,
+   "ref_score": 19.7,
+   "verdict": "趋势向下或已跌破长期均线；在结构重新出现更高的低点之前，任何买入都是在与自己的图形对赌",
+   "spark": "▃▃▃▃▅▆▇▇█▇█▆▄▄▄▂▂▃▄▄▅▂▁▃",
+   "news": [
+    {
+     "ticker": "SHEL",
+     "title": "How to Build $1,000 a Month in Dividend Income From Europe’s Oil Giants, Including 2 That Slashed Payouts in 2020 - The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPUnJCYjFia3JGR2ZRLWRBRXZoc1FBZ1hlWmdEakxMaFNSLWxBX0t6SVNOaGFpR3BFZ0tYRXY4c3BZTWp1SGVfTkpVQ0pHbklaRm14Tk8td0tmejh0OFJzcGRxeU9PT3cza05jN0pWRGUtdFV6eGVIWkoyQVhuU2ZTNGZlT3hsbWFBb053T3JSZ1l0SEVtLTFjblFYdVB2SXB4VEJvN3RCUm1sWjNzcnFRZUNFd0tfdWI1MXVRMXRCckN0a19XQTB0VEdJTHg3WTByYkNIMjM5RFJLZDFYeHc5dWp2Q2hnanRUdHJtd3R2Y2JkemRqOXJOSnFiRU44amZGTVU2VVJ0QzZQeG4xbDZIVmxCZVN4RFVvbVpoUV9TOA?oc=5",
+     "source": "The Globe and Mail",
+     "published": "2026-12-23T12:26:14+00:00",
+     "materiality": 6,
+     "lean": "neutral",
+     "fingerprint": "317ea143749c415d"
+    },
+    {
+     "ticker": "SHEL",
+     "title": "Will Shell stock break above GBX3,827 resistance amid continued buyback programme? - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOEJQdy1TQ0hQWVk2QVdWalU4VnBXMUN0Vjk3aHExbDYxV1h4T3V5ZDdSdDRiaWh6YVpvTEx6NDVOZHEwWld2SjEtUHNEa2dGbVpVN09sUkdJcmlzZFZZQVZsTUNINnZIR3NFN2ZybFdnQXQ1emcwWU5TUGYzajR5M3hUdWFUaHdsQWJV?oc=5",
+     "source": "Traders Union",
+     "published": "2026-12-22T08:19:35+00:00",
+     "materiality": 6,
+     "lean": "neutral",
+     "fingerprint": "5fdd210c02ed5f92"
+    },
+    {
+     "ticker": "SHEL",
+     "title": "Aterian: An Empty Shell Valued At $900+ Million - Strong Sell (Rating Downgrade) (ATER) - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMEU1U29vUV9wSnp6NDZvZEpnWDZnX0xZYmx3VWVEb3BoV0Q5ck5RTUxLZGRfZ3RINUNWN09yX3VZcndtQWh5c1VuOEVXRlIxZl91TDllQjAyS29mZmRmWEx3VEljbWRlTGg1LS1McGN4b2IzZllSUGdUY0FWVExGcGNUaEdTU0w0VDNsdG0wbndocDF6OWlVQWE1ZnpheElEU0xNSA?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-23T15:05:07+00:00",
+     "materiality": 5,
+     "lean": "neutral",
+     "fingerprint": "64dcbdcaa4d6ffe1"
+    },
+    {
+     "ticker": "SHEL",
+     "title": "Shell to sell stake in solar developer Silicon Ranch to Apollo in $1.46B deal (SHEL:NYSE) - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONEkyNjdJUklZTlVRSy1XTjdZY0NvdmNWcWpNUEFMbFN4NmZLeDAzWWo4cjZoUG9ZX05qUjhsM0drUktUbFNweWN6REo2dXJPNm5wODhtRi01OXE5MmhyRWxLX3BZY1Y0LW9FdExUZmtjbFpLZnNVb3gwU0Nxb1dyM0ZOOFlMcWVQT003WWZDS2IzNy1lX0x6Ni1oLVdhN1BHLWk3SkNxVmZ3TXRld0lac1p1ek8?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-22T13:21:18+00:00",
+     "materiality": 2,
+     "lean": "neutral",
+     "fingerprint": "efe4f12153a29fa0"
+    }
+   ],
+   "source": "screen",
+   "screen_rank": 1
+  },
+  {
+   "symbol": "WLY",
+   "sector": "Communication Services",
+   "price": 46.150001525878906,
+   "change_pct": -0.0006496054373891225,
+   "ret_1m": 0.00043356725125898166,
+   "ret_3m": -0.02633675072041186,
+   "rsi": 44.45555388981492,
+   "vol_ratio": 0.9315136710851637,
+   "atr_pct": 0.04630924243551048,
+   "sma20": 46.981500244140626,
+   "sma50": 49.40300025939941,
+   "sma200": 46.140090503692626,
+   "ext_200": 0.0002148028336763641,
+   "support": 45.65128338441383,
+   "resistance": 48.74830457980342,
+   "entry": 46.150001525878906,
+   "stop": 44.01,
+   "target": 47.53,
+   "r": 0.6448586402546247,
+   "earnings_date": "2027-03-04",
+   "earnings_in": 71.0,
+   "ref_score": 19.7,
+   "verdict": "均线与结构互相矛盾，属于震荡；这种形态里止损容易被扫，仓位应比顺势时更小",
+   "spark": "▃▃▃▃▅▇▇▇█▆▆▆▅▅▅▃▂▂▂▂▅▂▁▁",
+   "news": [
+    {
+     "ticker": "WLY",
+     "title": "Is John Wiley & Sons' (NYSE:WLY) Dividend Record Still Intact as AI Income Climbs to 26 Million USD? - Kalkine",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOemxGRVJ3LXpXZGxNbklPZHpYSEdNZDYyTEMtV0dkQktaUEFpblJldVlkQjIzcDNITHFtUmN1ZWxlemdGT1JJSjZaeUNndGstWXd3emctT0RrZ2NnTUE4QjdsU3ZQcEF1VjV2UzNuX3JJWGQ5TlIwendGSGxuQnprckpEdG5zcHBVQmRZR18xWXNOX0lBeWFmSWNEWHgtOWNYN2FfbHpDcDBjSDZSVkx1WDY0TEJGc3R6dndfX3BoQVNXdjFPdjVkQW1oenlLeV9yOHAw?oc=5",
+     "source": "Kalkine",
+     "published": "2026-12-22T17:42:00+00:00",
+     "materiality": 6,
+     "lean": "neutral",
+     "fingerprint": "e5ca693ee6cd3bb5"
+    },
+    {
+     "ticker": "WLY",
+     "title": "Can John Wiley & Sons (NYSE:WLY) Extend Its 33-Year Dividend Streak as AI Revenue Jumps to 26 Million USD? - kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWUxUQVFGQjJQcDg5VUkwcGFIY0lXWWlhMDJqNERKY1U4cFp4YVlwUHAtdWR0MV9VMGhJVkNOaVlKQUR6MjNNejc3VWFwOXBEVUxKR1ZaVWo1eU01NWg0cUZERWhCQjMyWF9Gb2hpMFdPOVNMY3o2YjJ2OUNnVTVOaHpSUGd4UVlZaTB3SE1Oc2FUcHZmNnpQY24xVENfamQ2bVBIVFdXQl9aY1E4czBfcjNXRGpWbEZ2MDkzeWdlRWlOUjRYZVF5cWd4TFY3NThyM1I0eXJGVnNZbWpZeEdMSQ?oc=5",
+     "source": "kalkine.com",
+     "published": "2026-12-22T17:40:00+00:00",
+     "materiality": 6,
+     "lean": "bullish",
+     "fingerprint": "2b1f4315a2707b97"
+    }
+   ],
+   "source": "screen",
+   "screen_rank": 3
+  }
+ ],
+ "breakouts": [
+  {
+   "symbol": "BH-A",
+   "triggers": [
+    "rs"
+   ],
+   "breakout_low": 2122.22,
+   "sma20": 1993.02,
+   "price": 2126.91,
+   "vol_ratio": 0.24,
+   "rs_1m": 0.1535,
+   "ext_200": 0.1791
+  }
+ ],
+ "regime": [
+  "⚡ 盘中 SPY 733.10（较上一收盘 +0.2%），离 200 日线 +0.2%",
+  "标普500 收 7,349，近一周 +5.2%，近一月 +2.4%，在 200 日线下方",
+  "10 年期美债收益率 5.01%，较一月前 -0.04 个百分点",
+  "收益率曲线正向，10年期高于3月期 0.71 个百分点",
+  "VIX 17.0，波动平静",
+  "美元指数 106.2，近一月 +2.2%",
+  "原油 84 美元（月 +0.4%），黄金 3,607 美元（月 +2.6%）",
+  "本周最强板块：科技 +10.2%、通信 +6.2%；最弱：必需消费 -1.0%"
+ ],
+ "macro_news": [
+  {
+   "title": "S&P 500 Fund Wins Back Everything It Lost in Tuesday's Chip Selloff - StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQemZ3ejIyOUVhWUVzTC1WaDE1eXlYc0w1Wk16bU9fdEsyMzZaZF9sU2Q1djkzMmMzNFpXRHJ4RnNiT3ZZYjFBUHpxaTllNzRleVRuakxFTm1ScEliaW5JX0J3MkplbG53TllnTHdfOXpQc2Y3UnNySmVLczhybnJDbHNB?oc=5",
+   "source": "StockTitan",
+   "published": "2026-12-23T18:07:36+00:00",
+   "lean": "bullish",
+   "materiality": 5
+  },
+  {
+   "title": "Stock Market Today: Chip Stocks Sink on the China Export Bill and an Nvidia (NVDA) Downgrade, While Most of Wall Street Rises - ChartMill",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeTIyN2YzVklEYVE3enRyY3RCNklvcVdOaWxZcVNzSkVNMWVYXzktVGIwXzg1cXVRNnk3Wk4yX3BsYzFPN3M2RTJheDFHQUNJV2hxOHViU3RlSFNISFcxc3JmdmhibzVOdXI0azhLUFlMbF9ZWlg4cWRMd2Z4T0dSb3N3THlwRXpINlFQVExoWndJM2cxRml5THJvMDk5TmpJdkpzVQ?oc=5",
+   "source": "ChartMill",
+   "published": "2026-12-23T09:08:21+00:00",
+   "lean": "bearish",
+   "materiality": 5
+  },
+  {
+   "title": "Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYlVXRW5hUF8xTUpmQWdfWnJ5UXVsMDl2RVNlZ3JYQ3VpX2xMUFE0ZXpESVgtT25UdVd4TjBUZ21TYTdYcUNzdjFoQlJ6VWlFYUlpZDY5YVdaeXB0YmRPS2p6anRMMGJwVVBWYTFJRTRNVExQMU43VlEyWTlFYjhibXUwRlEyMzlzbkpBVmxVQ29PSTlIWWhJQ3lJYw?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-23T19:57:13+00:00",
+   "lean": "bullish",
+   "materiality": 0
+  },
+  {
+   "title": "Elon Musk just answered my biggest question about getting free SpaceX stock for my kids - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRTVwREhMTFl2S0I1VEx4RUxvNGh0THlaN0RGZGItaEoxaVBZc28yLXNuUngwS0pBZHBFNFZUcjhkbWE2LWNDN3pxUDJPNFMyR1ZDbUpvSWE3cUg4LUpxZDRHOHVSNEVBZnJsdnJ2S3ZicmpxUVVkV1phaldld2h2VFdGa2xQYXVza0pUVkhJY2gzZHZweXNhdEVYZVpIU3czbmJ5ZG1BYl9OdDJJVi1PcU9zLURxRmtwUFRaaTdpR1BnTXRIVWl0NlRpMkVVTldFWkEycDJRdmN4MkFORDVhNg?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-23T19:40:08+00:00",
+   "lean": "neutral",
+   "materiality": 0
+  },
+  {
+   "title": "Stock market today: Dow, S&P 500, Nasdaq edge higher as PCE inflation data comes in hotter-than-expected - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMHlVREFpald3MWNUaElIWmpyYW9meTJBbHZHcGZzeTlKWjBjanFXZHB3N1haMWxHTE9wVGtXZ0YzOEljYVBLV253MmhmVGI3cTVnekFENFFmRjFsRWZKSkl5bTQzN0FMN0FKNGRXN0J1bzlXQk1vVk0yREVBV3NmWnZ6UnFPV0NINEl3a2Z0TWcwTXV2T1UwTE1ab25IREpWLWxIVFhHM0UyS2QzT2ZvNGZR?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-23T19:30:46+00:00",
+   "lean": "neutral",
+   "materiality": 0
+  },
+  {
+   "title": "Could Buying Credo Technology Today Set You Up for Life? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQjVOTjR3cjIwQ2RId1R0RzVQQTB1UGNSM0RyWklzZlhCdG4yMGNpWGQ0aE9aTjdFRk9pU2JIX0dvZGlQNm1XUkRnRHQ0UzdXWVNtVm4tblM3RHlobE5ISlV0cEJZVXdpemRVdEcyWlV3UG9FLVJpMDRfVDMxQ2FXTjBnZDB3U01PajBwSExQMGRsRXpPc25UN2JRdnJVNWJFUmc?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-23T19:22:02+00:00",
+   "lean": "neutral",
+   "materiality": 0
+  },
+  {
+   "title": "Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSENkZ3J2TXNkSndMbWg0UmdoZVJ6Ym14WlBOOUdaOGxrNXZUckNSMXJjVUt1WmEzbnhNVlFpOUZuQXl4SS1TbTdLNllRemszWnZVVTY2V2M5SlA2azJ3RktGb1JXQ3V4R3czUHRqMXNPVnBHazE3Y3R3MDF1OGcyZ3YyRTFLMkE?oc=5",
+   "source": "WSJ",
+   "published": "2026-12-23T19:12:00+00:00",
+   "lean": "neutral",
+   "materiality": 0
+  },
+  {
+   "title": "Financial Stocks Rise As Rate Hike Expectations Grow - Finimize",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZnlGY2d6SGR4anZXY2FMQWdBSXlBRFh5UHhiM2REdWxDOWFBMkEzN3ZYZjczbzlsR183dUltNEhrcm1DNUhLak5XV2Q5MUJnUHpoMjd3ZDJGWFd3a1pIa2dJQi1vMFhqb3RpWS0tbWlLakdIRnhxNmdVbFpiYzlUNHlSU2dPSjZ2?oc=5",
+   "source": "Finimize",
+   "published": "2026-12-23T18:57:18+00:00",
+   "lean": "neutral",
+   "materiality": 0
+  },
+  {
+   "title": "Stock Market Today: Stocks Move Higher After Warm November Inflation Data - Investopedia",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdTM2Mk5RbExNc1Z2bjY4c1lPT1VQTDhEbWRBSF9HTG9xbGlfaXJKTW9WbmR1Y1VMdGR3ZG4xWnNRVzBOTS1IT2gyd3M3dTZYYm1TNWxOdkoxN251YmdmeENtVFEzZE5XLTU0Z2FmNHVDNGpJVUZxY2w0ZnBjVEhETUdGbExEdndXWUl1cFNaSTdYUlBhMEFNN2JB?oc=5",
+   "source": "Investopedia",
+   "published": "2026-12-23T18:56:32+00:00",
+   "lean": "neutral",
+   "materiality": 0
+  },
+  {
+   "title": "Elon Musk Gifted $1.5 Billion of SpaceX Stock for Trump Accounts. Today SPCX Is Gaining 5%. Here’s What the Gift Means for Shareholders - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa3ZfWE5wQWZ3RWlBLVRhazVSMlN6c2RDc09TSmIyb2lHNXc2cDA3SktVeVBzRmtQOFJ5NVJHSVNYMWpPQVB5LXNWVFhSOHhVOHplaTRHMFR4Mk5qX0JKcU5GZFV5eUdsQ0xXbXVCbzRMc3YtYXFlSTlObW5nenp2QlQ5VWhTRWs4MEh2OU1n?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-23T18:53:59+00:00",
+   "lean": "neutral",
+   "materiality": 0
+  }
+ ],
+ "policy_brief": "## Policy and political backdrop\n\n### trade (82)\n- [10/bearish] The New York Times. . The House on Monday overwhelmingly gave final approval to legislation aimed at tightening U.S. semiconductor export co (27h ago, Facebook)\n  sectors: Technology-\n- [9/bearish] US to impose Section 232 tariffs up to 100% on anthracite coal imports - Steel Market Update (2h ago, Steel Market Update)\n  sectors: Consumer Cyclical-, Industrials-, Consumer Defensive-, Technology-, Basic Materials-\n- [9/bearish] Court Extends IEEPA Tariff Refund Relief to Importers Without Individual Lawsuits - JD Supra (1h ago, JD Supra)\n  sectors: Consumer Cyclical-, Industrials-, Consumer Defensive-, Technology-, Basic Materials-\n- [9/bearish] Latest U.S. battery investigation carries strong chance of tariffs or price floors, says Intertek CEA - pv magazine USA (31h ago, pv magazine USA)\n  sectors: Consumer Cyclical-, Industrials-, Consumer Defensive-, Technology-, Basic Materials-\n  ... and 78 more in trade\n\n### monetary (2)\n- [8/bearish] US Dollar: What do Fed rate hikes and the debt ceiling mean for the 2027 outlook? - BNY - www.tmgm.com (36h ago, www.tmgm.com)\n  sectors: Real Estate-, Utilities-, Technology-, Consumer Cyclical-, Financial Services-, Healthcare-, Consumer Defensive-, Industrials-, Energy-, Basic Materials-, Communication Services-\n- [3/neutral] Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats - MarketWatch (9h ago, MarketWatch)\n  sectors: Financial Services?, Real Estate?, Utilities?, Technology?\n\n### fiscal (3)\n- [7/bearish] Government Shutdown And Hitting The Debt Limit: A Primer On What It All Means - Legal 500 (47h ago, Legal 500)\n  sectors: Technology-, Healthcare-, Financial Services-, Consumer Cyclical-, Consumer Defensive-, Industrials-, Energy-, Utilities-, Real Estate-, Basic Materials-, Communication Services-\n- [7/bearish] Panel backs $110M bump in state borrowing as debt limit nears - AOL.com (5h ago, AOL.com)\n  sectors: Technology-, Healthcare-, Financial Services-, Consumer Cyclical-, Consumer Defensive-, Industrials-, Energy-, Utilities-, Real Estate-, Basic Materials-, Communication Services-\n- [3/bearish] The Debt Ceiling Could Put Real Estate Tax Breaks on the Table in 2027 - Globest (10h ago, Globest)\n  sectors: Technology-, Healthcare-, Financial Services-, Consumer Cyclical-, Consumer Defensive-, Industrials-, Energy-, Utilities-, Real Estate-, Basic Materials-, Communication Services-\n\n### regulatory (3)\n- [7/bearish] Rand Paul Blocks $35 Insulin Cap Bill, Says It Misdiagnoses Drug Prices - Hoodline (28h ago, Hoodline)\n  sectors: Healthcare-\n- [6/bearish] FTC And DOJ Clarify HSR Reporting Obligations For “Reverse Acquihires” - Legal 500 (5h ago, Legal 500)\n  sectors: Technology-, Communication Services-, Consumer Cyclical-\n- [6/bearish] FTC and DOJ clarify premerger notification requirements for certain reverse acquihire transactions - Hogan Lovells Cadwalader (31h ago, Hogan Lovells Cadwalader)\n  sectors: Technology-, Communication Services-, Consumer Cyclical-\n\n### geopolitical (1)\n- [6/neutral] U.S. Chip Controls Put China Truce Extension and Allied Ties at Risk - 매일경제 (12h ago, 매일경제)\n  sectors: Energy-, Industrials-, Basic Materials-, Consumer Cyclical+\n\n_Sector effects above are directional heuristics, not modelled relationships. The sign can invert — a rate cut is bullish for duration unless it signals a recession — and a scheduled event may already be priced._",
+ "tilt": {
+  "Technology": -0.9624765478424016,
+  "Consumer Cyclical": -0.9395770392749244,
+  "Industrials": -0.9426934097421203,
+  "Consumer Defensive": -0.9408284023668639,
+  "Basic Materials": -0.9406528189910979,
+  "Real Estate": -0.5555555555555556,
+  "Utilities": -0.5555555555555556,
+  "Financial Services": -0.6491228070175439,
+  "Healthcare": -0.6153846153846154,
+  "Energy": -0.5555555555555556,
+  "Communication Services": -0.6491228070175439
+ },
+ "limits": {
+  "risk_pct": 0.01,
+  "max_name_weight": 0.1,
+  "max_daily_new_risk": 0.04,
+  "daily_drawdown_halt": 0.03,
+  "max_positions": 10,
+  "max_aggressive": 4,
+  "max_per_sector": 3,
+  "min_r": 2.0,
+  "min_stop_atrs": 1.0,
+  "max_stop_pct": 0.1,
+  "max_limit_deviation": 0.03,
+  "earnings_blackout_days": 1,
+  "reentry_days": 10
+ },
+ "reminders": [],
+ "warnings": [],
+ "path": ""
+}
