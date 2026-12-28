@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-23T20:12:51",
+ "saved_at": "2026-12-28T20:13:15",
  "positions": {
   "TSM": {
    "symbol": "TSM",
@@ -93,30 +93,6 @@
    "sleeve": "core",
    "triggers": [],
    "stop0": 282.5,
-   "pending": false,
-   "trimmed": false,
-   "staged": NaN
-  },
-  "KO": {
-   "symbol": "KO",
-   "shares": 20,
-   "entry": 92.3285,
-   "stop": 90.8,
-   "target": 95.2,
-   "opened": "2026-12-17",
-   "horizon_days": 30,
-   "sector": "",
-   "thesis": "外来程序的 20 股，没有止损；止损 90.8（2.3%、1.37 ATR），目标 95.2（20 日线）",
-   "invalidation": "",
-   "principles": [],
-   "regime": "",
-   "parent_id": "3174f092-d880-498a-b588-247917fcdeba",
-   "legs": {},
-   "adopted": true,
-   "stop_raised": false,
-   "sleeve": "core",
-   "triggers": [],
-   "stop0": 90.8,
    "pending": false,
    "trimmed": false,
    "staged": NaN
@@ -1506,6 +1482,22 @@
    "pnl": -44.35,
    "r": -1.0148741418764322,
    "reviewed": true,
+   "sleeve": "core"
+  },
+  {
+   "symbol": "KO",
+   "shares": 20,
+   "entry": 92.3285,
+   "exit": 95.2,
+   "opened": "2026-12-17",
+   "closed": "2026-12-28",
+   "reason": "target: 交易所触发止盈",
+   "thesis": "外来程序的 20 股，没有止损；止损 90.8（2.3%、1.37 ATR），目标 95.2（20 日线）",
+   "invalidation": "",
+   "principles": [],
+   "pnl": 57.43,
+   "r": 1.878639188747126,
+   "reviewed": false,
    "sleeve": "core"
   }
  ]
