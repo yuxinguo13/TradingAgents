@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-28T20:24:54",
+ "saved_at": "2026-12-29T20:12:57",
  "positions": {
   "TSM": {
    "symbol": "TSM",
@@ -45,30 +45,6 @@
    "sleeve": "core",
    "triggers": [],
    "stop0": 115.62,
-   "pending": false,
-   "trimmed": false,
-   "staged": NaN
-  },
-  "APA": {
-   "symbol": "APA",
-   "shares": 142,
-   "entry": 40.3,
-   "stop": 37.5,
-   "target": 43.0,
-   "opened": "2026-12-14",
-   "horizon_days": 30,
-   "sector": "",
-   "thesis": "外来程序的 142 股，没有止损；实时 ATR 4.21%，止损 37.5（5.7%、1.35 ATR），目标 43",
-   "invalidation": "",
-   "principles": [],
-   "regime": "",
-   "parent_id": "fb551443-dd33-411f-9b8b-46876ab5795a",
-   "legs": {},
-   "adopted": true,
-   "stop_raised": false,
-   "sleeve": "core",
-   "triggers": [],
-   "stop0": 37.5,
    "pending": false,
    "trimmed": false,
    "staged": NaN
@@ -1498,6 +1474,22 @@
    "pnl": 57.43,
    "r": 1.878639188747126,
    "reviewed": true,
+   "sleeve": "core"
+  },
+  {
+   "symbol": "APA",
+   "shares": 142,
+   "entry": 40.3,
+   "exit": 43.006268,
+   "opened": "2026-12-14",
+   "closed": "2026-12-29",
+   "reason": "target: 交易所触发止盈",
+   "thesis": "外来程序的 142 股，没有止损；实时 ATR 4.21%，止损 37.5（5.7%、1.35 ATR），目标 43",
+   "invalidation": "",
+   "principles": [],
+   "pnl": 384.29,
+   "r": 0.9665242857142872,
+   "reviewed": false,
    "sleeve": "core"
   }
  ]

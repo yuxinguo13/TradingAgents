@@ -1017,40 +1017,40 @@
  },
  "JPM": {
   "symbol": "JPM",
-  "fetched_at": 1798489388.649344,
+  "fetched_at": 1798575386.5004358,
   "name": "JPMorgan Chase & Co.",
-  "sector": "Financial Services",
-  "industry": "Banks - Diversified",
-  "website": "https://www.jpmorganchase.com",
-  "market_cap": 827461402624.0,
-  "pe_trailing": 13.07005,
-  "pe_forward": 12.170818,
-  "ps": 4.3383236,
+  "sector": "",
+  "industry": "",
+  "website": "",
+  "market_cap": 827116158976.0,
+  "pe_trailing": 13.064597,
+  "pe_forward": 12.16574,
+  "ps": NaN,
   "ev_ebitda": NaN,
-  "peg": 1.53,
-  "eps_trailing": 23.84,
-  "eps_forward": 25.6014,
-  "dividend_yield": 0.019743178,
-  "beta": 1.026,
-  "revenue_ttm": 190732992512.0,
-  "revenue_growth": 0.102,
-  "earnings_growth": 0.099,
-  "gross_margin": 0.0,
-  "operating_margin": 0.44787997,
-  "profit_margin": 0.34592,
-  "roe": 0.18013,
+  "peg": NaN,
+  "eps_trailing": NaN,
+  "eps_forward": NaN,
+  "dividend_yield": 0.01974825,
+  "beta": NaN,
+  "revenue_ttm": NaN,
+  "revenue_growth": NaN,
+  "earnings_growth": NaN,
+  "gross_margin": NaN,
+  "operating_margin": NaN,
+  "profit_margin": NaN,
+  "roe": NaN,
   "debt_to_equity": NaN,
   "current_ratio": NaN,
-  "total_cash": 1591950966784.0,
-  "total_debt": 1335691968512.0,
+  "total_cash": NaN,
+  "total_debt": NaN,
   "free_cashflow": NaN,
-  "target_mean": 369.95834,
-  "target_high": 425.0,
-  "target_low": 312.0,
-  "rating_mean": 2.0,
-  "analysts": 24.0,
-  "short_pct_float": 0.01,
-  "held_institutions": 0.75597,
+  "target_mean": NaN,
+  "target_high": NaN,
+  "target_low": NaN,
+  "rating_mean": NaN,
+  "analysts": NaN,
+  "short_pct_float": NaN,
+  "held_institutions": NaN,
   "quarters": [
    {
     "label": "2026-09-30",
@@ -1869,20 +1869,20 @@
  },
  "NVDA": {
   "symbol": "NVDA",
-  "fetched_at": 1798489390.1953318,
+  "fetched_at": 1798575388.1859524,
   "name": "NVIDIA Corporation",
   "sector": "Technology",
   "industry": "Semiconductors",
   "website": "https://www.nvidia.com",
-  "market_cap": 3411959873536.0,
-  "pe_trailing": 15.270138,
-  "pe_forward": 8.543245,
-  "ps": 9.4303055,
-  "ev_ebitda": 13.836,
+  "market_cap": 3358200168448.0,
+  "pe_trailing": 15.029538,
+  "pe_forward": 8.408636,
+  "ps": 9.280724,
+  "ev_ebitda": 13.837,
   "peg": 0.16,
   "eps_trailing": 9.31,
   "eps_forward": 16.64063,
-  "dividend_yield": 0.0036663609,
+  "dividend_yield": 0.003665844,
   "beta": 2.318,
   "revenue_ttm": 361808003072.0,
   "revenue_growth": 1.032,
@@ -1902,7 +1902,7 @@
   "rating_mean": 1.66154,
   "analysts": 59.0,
   "short_pct_float": 0.016,
-  "held_institutions": 0.71943,
+  "held_institutions": 0.71941,
   "quarters": [
    {
     "label": "2026-10-31",
@@ -2082,20 +2082,20 @@
  },
  "TSM": {
   "symbol": "TSM",
-  "fetched_at": 1798489391.6271763,
+  "fetched_at": 1798575389.3862884,
   "name": "Taiwan Semiconductor Manufacturing Company Limited",
   "sector": "Technology",
   "industry": "Semiconductors",
   "website": "https://www.tsmc.com",
-  "market_cap": 1799628259328.0,
-  "pe_trailing": 22.487684,
-  "pe_forward": 14.81289,
-  "ps": 0.3639423,
-  "ev_ebitda": 3.206,
+  "market_cap": 1779997605888.0,
+  "pe_trailing": 22.242386,
+  "pe_forward": 14.651308,
+  "ps": 0.35997236,
+  "ev_ebitda": 3.205,
   "peg": 0.65,
   "eps_trailing": 15.43,
   "eps_forward": 23.42453,
-  "dividend_yield": 0.08043435,
+  "dividend_yield": 0.08045284,
   "beta": 1.236,
   "revenue_ttm": 4944817553408.0,
   "revenue_growth": 0.509,
@@ -2115,7 +2115,7 @@
   "rating_mean": 1.38095,
   "analysts": 20.0,
   "short_pct_float": 0.0067000003,
-  "held_institutions": 0.15427,
+  "held_institutions": 0.15426,
   "quarters": [
    {
     "label": "2026-09-30",
@@ -6171,16 +6171,16 @@
  },
  "TBBB": {
   "symbol": "TBBB",
-  "fetched_at": 1797970603.3266833,
+  "fetched_at": 1798575417.7036583,
   "name": "BBB Foods Inc.",
   "sector": "Consumer Defensive",
   "industry": "Discount Stores",
   "website": "https://tiendas3b.com",
-  "market_cap": 7823318528.0,
+  "market_cap": 7760626176.0,
   "pe_trailing": NaN,
-  "pe_forward": 519.94275,
-  "ps": 0.07877232,
-  "ev_ebitda": 11.318,
+  "pe_forward": 515.7762,
+  "ps": 0.07814108,
+  "ev_ebitda": 11.309,
   "peg": NaN,
   "eps_trailing": -0.91,
   "eps_forward": 0.1248022,
@@ -6198,53 +6198,53 @@
   "total_cash": 7294539776.0,
   "total_debt": 17057215488.0,
   "free_cashflow": 4360269824.0,
-  "target_mean": 71.410416,
-  "target_high": 92.730995,
-  "target_low": 47.07291,
+  "target_mean": 71.57223,
+  "target_high": 92.94112,
+  "target_low": 47.179573,
   "rating_mean": 1.78571,
   "analysts": 14.0,
-  "short_pct_float": 0.021,
-  "held_institutions": 0.72002,
+  "short_pct_float": 0.0211,
+  "held_institutions": 0.71807,
   "quarters": [
    {
     "label": "2026-09-30",
-    "revenue": NaN,
+    "revenue": 28445449000.0,
     "gross": 4743303000.0,
     "operating": 681674000.0,
     "net": 23255000.0,
-    "eps": NaN
+    "eps": 0.14
    },
    {
     "label": "2026-06-30",
-    "revenue": NaN,
+    "revenue": 26037292000.0,
     "gross": 4362256000.0,
     "operating": 352210000.0,
     "net": -386336000.0,
-    "eps": NaN
+    "eps": -3.253192
    },
    {
     "label": "2026-03-31",
-    "revenue": NaN,
+    "revenue": 22860346000.0,
     "gross": 3704002000.0,
     "operating": -18430000.0,
     "net": -558259000.0,
-    "eps": NaN
+    "eps": -4.76
    },
    {
     "label": "2025-12-31",
-    "revenue": NaN,
+    "revenue": 21972484000.0,
     "gross": 3580291000.0,
     "operating": -485945000.0,
     "net": -1042507000.0,
-    "eps": NaN
+    "eps": -9.019495
    },
    {
     "label": "2025-09-30",
-    "revenue": NaN,
+    "revenue": 20278992000.0,
     "gross": 3276798000.0,
     "operating": -879793000.0,
     "net": -1424010000.0,
-    "eps": NaN
+    "eps": -12.339925
    },
    {
     "label": "2025-03-31",
@@ -6258,35 +6258,35 @@
   "years": [
    {
     "label": "2025-12-31",
-    "revenue": NaN,
+    "revenue": 78152943000.0,
     "gross": 12643474000.0,
     "operating": -675230000.0,
     "net": -2839571000.0,
-    "eps": NaN
+    "eps": -24.69
    },
    {
     "label": "2024-12-31",
-    "revenue": NaN,
+    "revenue": 57439019000.0,
     "gross": 9376106000.0,
     "operating": 1328509000.0,
     "net": 334422000.0,
-    "eps": NaN
+    "eps": 2.4
    },
    {
     "label": "2023-12-31",
-    "revenue": NaN,
+    "revenue": 44078459000.0,
     "gross": 7039917000.0,
     "operating": 793863000.0,
     "net": -306153000.0,
-    "eps": NaN
+    "eps": -2.728618
    },
    {
     "label": "2022-12-31",
-    "revenue": NaN,
+    "revenue": 32580397000.0,
     "gross": 4924754000.0,
     "operating": 520269000.0,
     "net": -565110000.0,
-    "eps": NaN
+    "eps": -5.036597
    }
   ],
   "surprises": [
@@ -14389,16 +14389,16 @@
  },
  "SG": {
   "symbol": "SG",
-  "fetched_at": 1798489419.2354095,
+  "fetched_at": 1798575406.334132,
   "name": "Sweetgreen, Inc.",
   "sector": "Consumer Cyclical",
   "industry": "Restaurants",
   "website": "https://www.sweetgreen.com",
-  "market_cap": 1509814144.0,
-  "pe_trailing": 84.43333,
-  "pe_forward": -24.690033,
-  "ps": 2.202838,
-  "ev_ebitda": -26.006,
+  "market_cap": 1531868288.0,
+  "pe_trailing": 85.666664,
+  "pe_forward": -25.050686,
+  "ps": 2.2350152,
+  "ev_ebitda": -26.756,
   "peg": NaN,
   "eps_trailing": 0.15,
   "eps_forward": -0.51296,
@@ -14419,10 +14419,10 @@
   "target_mean": 12.96667,
   "target_high": 18.0,
   "target_low": 8.1,
-  "rating_mean": 2.35714,
+  "rating_mean": NaN,
   "analysts": 12.0,
   "short_pct_float": 0.2777,
-  "held_institutions": 1.0381,
+  "held_institutions": 1.0379901,
   "quarters": [
    {
     "label": "2026-09-30",
@@ -15405,16 +15405,16 @@
  },
  "LIND": {
   "symbol": "LIND",
-  "fetched_at": 1798489410.9012983,
+  "fetched_at": 1798575400.3568616,
   "name": "Lindblad Expeditions Holdings, Inc.",
   "sector": "Consumer Cyclical",
   "industry": "Travel Services",
   "website": "https://www.expeditions.com",
-  "market_cap": 2648122624.0,
+  "market_cap": 2650420736.0,
   "pe_trailing": NaN,
-  "pe_forward": 67.903625,
-  "ps": 3.080674,
-  "ev_ebitda": 21.787,
+  "pe_forward": 67.962555,
+  "ps": 3.0833473,
+  "ev_ebitda": 21.792,
   "peg": NaN,
   "eps_trailing": -0.01,
   "eps_forward": 0.59393,
@@ -15438,7 +15438,7 @@
   "rating_mean": 3.0,
   "analysts": 4.0,
   "short_pct_float": 0.068,
-  "held_institutions": 0.87801003,
+  "held_institutions": 0.87874,
   "quarters": [
    {
     "label": "2026-09-30",
@@ -18058,17 +18058,17 @@
  },
  "FIGS": {
   "symbol": "FIGS",
-  "fetched_at": 1797970570.8740757,
+  "fetched_at": 1798575416.228417,
   "name": "FIGS, Inc.",
   "sector": "Consumer Cyclical",
   "industry": "Apparel Manufacturing",
   "website": "https://www.wearfigs.com",
-  "market_cap": 3757213952.0,
-  "pe_trailing": 59.64474,
-  "pe_forward": 52.51147,
-  "ps": 5.0155973,
-  "ev_ebitda": 41.826,
-  "peg": 0.5,
+  "market_cap": 3714941952.0,
+  "pe_trailing": 58.973686,
+  "pe_forward": 51.92067,
+  "ps": 4.9591675,
+  "ev_ebitda": 40.417,
+  "peg": 0.49,
   "eps_trailing": 0.38,
   "eps_forward": 0.43162,
   "dividend_yield": 0.0,
@@ -18090,82 +18090,82 @@
   "target_low": 15.0,
   "rating_mean": NaN,
   "analysts": 9.0,
-  "short_pct_float": 0.2066,
-  "held_institutions": 1.00987,
+  "short_pct_float": 0.2251,
+  "held_institutions": 1.0133001,
   "quarters": [
    {
     "label": "2026-09-30",
-    "revenue": NaN,
+    "revenue": 190689000.0,
     "gross": 132082000.0,
     "operating": 22209000.0,
     "net": 19281000.0,
-    "eps": NaN
+    "eps": 0.1
    },
    {
     "label": "2026-06-30",
-    "revenue": NaN,
+    "revenue": 196619000.0,
     "gross": 147855000.0,
     "operating": 35262000.0,
     "net": 28379000.0,
-    "eps": NaN
+    "eps": 0.15
    },
    {
     "label": "2026-03-31",
-    "revenue": NaN,
+    "revenue": 159902000.0,
     "gross": 108298000.0,
     "operating": 4483000.0,
     "net": 6288000.0,
-    "eps": NaN
+    "eps": 0.03
    },
    {
     "label": "2025-12-31",
-    "revenue": NaN,
+    "revenue": 201896000.0,
     "gross": 127066000.0,
     "operating": 18808000.0,
     "net": 18507000.0,
-    "eps": NaN
+    "eps": 0.1
    },
    {
     "label": "2025-09-30",
-    "revenue": NaN,
+    "revenue": 151661000.0,
     "gross": 106068000.0,
     "operating": 9635000.0,
     "net": 8746000.0,
-    "eps": NaN
+    "eps": 0.05
    }
   ],
   "years": [
    {
     "label": "2025-12-31",
-    "revenue": NaN,
+    "revenue": 631098000.0,
     "gross": 419839000.0,
     "operating": 38147000.0,
     "net": 34250000.0,
-    "eps": NaN
+    "eps": 0.19
    },
    {
     "label": "2024-12-31",
-    "revenue": NaN,
+    "revenue": 555558000.0,
     "gross": 375623000.0,
     "operating": 2265000.0,
     "net": 2720000.0,
-    "eps": NaN
+    "eps": 0.02
    },
    {
     "label": "2023-12-31",
-    "revenue": NaN,
+    "revenue": 545646000.0,
     "gross": 376963000.0,
     "operating": 34045000.0,
     "net": 22637000.0,
-    "eps": NaN
+    "eps": 0.12
    },
    {
     "label": "2022-12-31",
-    "revenue": NaN,
+    "revenue": 505835000.0,
     "gross": 354460000.0,
     "operating": 37666000.0,
     "net": 21186000.0,
-    "eps": NaN
+    "eps": 0.11
    }
   ],
   "surprises": [
@@ -18222,20 +18222,20 @@
  },
  "ZIM": {
   "symbol": "ZIM",
-  "fetched_at": 1798489397.639457,
+  "fetched_at": 1798575393.6708999,
   "name": "ZIM Integrated Shipping Services Ltd.",
   "sector": "Industrials",
   "industry": "Marine Shipping",
   "website": "https://www.zim.com",
-  "market_cap": 4061047808.0,
-  "pe_trailing": 4.8017116,
-  "pe_forward": 5.0238805,
-  "ps": 0.55073273,
-  "ev_ebitda": 5.954,
-  "peg": 0.11,
+  "market_cap": 4084574208.0,
+  "pe_trailing": 4.829529,
+  "pe_forward": 5.052985,
+  "ps": 0.5539232,
+  "ev_ebitda": 5.982,
+  "peg": 0.12,
   "eps_trailing": 7.01,
   "eps_forward": 6.7,
-  "dividend_yield": 0.08670867,
+  "dividend_yield": 0.08601191,
   "beta": 1.18,
   "revenue_ttm": 7373899776.0,
   "revenue_growth": 0.526,
@@ -18355,21 +18355,15 @@
    },
    {
     "when": "2026-08-19",
-    "estimate": 1.38,
-    "actual": NaN,
-    "surprise_pct": NaN
-   },
-   {
-    "when": "2026-08-19",
     "estimate": 2.44,
     "actual": 0.73,
     "surprise_pct": -0.6994
    },
    {
     "when": "2026-05-20",
-    "estimate": -1.37,
+    "estimate": -0.34,
     "actual": -0.62,
-    "surprise_pct": 0.5490999999999999
+    "surprise_pct": -0.8149
    },
    {
     "when": "2026-03-09",
@@ -18388,6 +18382,12 @@
     "estimate": 1.3,
     "actual": 0.19,
     "surprise_pct": -0.8538
+   },
+   {
+    "when": "2025-05-19",
+    "estimate": 1.96,
+    "actual": 2.44,
+    "surprise_pct": 0.2421
    }
   ],
   "error": ""
@@ -22802,20 +22802,20 @@
  },
  "PG": {
   "symbol": "PG",
-  "fetched_at": 1798489402.0595202,
+  "fetched_at": 1798575413.1350093,
   "name": "The Procter & Gamble Company",
   "sector": "Consumer Defensive",
   "industry": "Household & Personal Products",
   "website": "https://www.pginvestor.com",
-  "market_cap": 407350378496.0,
-  "pe_trailing": 26.468374,
-  "pe_forward": 23.62463,
-  "ps": 4.633088,
-  "ev_ebitda": 17.284,
-  "peg": 6.72,
+  "market_cap": 405843574784.0,
+  "pe_trailing": 26.370468,
+  "pe_forward": 23.537243,
+  "ps": 4.61595,
+  "ev_ebitda": 17.178,
+  "peg": 6.68,
   "eps_trailing": 6.64,
   "eps_forward": 7.43927,
-  "dividend_yield": 0.024312992,
+  "dividend_yield": 0.024471056,
   "beta": 0.334,
   "revenue_ttm": 87921999872.0,
   "revenue_growth": 0.04,
@@ -22829,7 +22829,7 @@
   "total_cash": 15365000192.0,
   "total_debt": 38925000704.0,
   "free_cashflow": 12652999680.0,
-  "target_mean": 181.3913,
+  "target_mean": 181.47826,
   "target_high": 205.0,
   "target_low": 151.0,
   "rating_mean": 2.0,
@@ -26542,20 +26542,20 @@
  },
  "EXPO": {
   "symbol": "EXPO",
-  "fetched_at": 1798489394.8029084,
+  "fetched_at": 1798575390.6235116,
   "name": "Exponent, Inc.",
   "sector": "Industrials",
   "industry": "Engineering & Construction",
   "website": "https://www.exponent.com",
-  "market_cap": 4493231104.0,
-  "pe_trailing": 40.728447,
-  "pe_forward": 33.787453,
-  "ps": 7.705474,
-  "ev_ebitda": 29.532,
-  "peg": 10.85,
+  "market_cap": 4454000640.0,
+  "pe_trailing": 40.372845,
+  "pe_forward": 32.086945,
+  "ps": 7.638197,
+  "ev_ebitda": 29.507,
+  "peg": 10.84,
   "eps_trailing": 2.32,
   "eps_forward": 2.9191,
-  "dividend_yield": 0.013035185,
+  "dividend_yield": 0.013046246,
   "beta": 0.62,
   "revenue_ttm": 583121984.0,
   "revenue_growth": 0.117,
@@ -26575,7 +26575,7 @@
   "rating_mean": NaN,
   "analysts": 3.0,
   "short_pct_float": 0.0508,
-  "held_institutions": 1.02035,
+  "held_institutions": 1.02037,
   "quarters": [
    {
     "label": "2026-09-30",
@@ -28418,20 +28418,20 @@
  },
  "TW": {
   "symbol": "TW",
-  "fetched_at": 1798489420.8178017,
+  "fetched_at": 1798575407.981083,
   "name": "Tradeweb Markets Inc.",
   "sector": "Financial Services",
   "industry": "Capital Markets",
   "website": "https://www.tradeweb.com",
-  "market_cap": 27004465152.0,
-  "pe_trailing": 29.603285,
-  "pe_forward": 26.596731,
-  "ps": 11.84207,
+  "market_cap": 26962708480.0,
+  "pe_trailing": 29.55751,
+  "pe_forward": 26.555607,
+  "ps": 11.823758,
   "ev_ebitda": NaN,
   "peg": 0.98,
   "eps_trailing": 4.26,
   "eps_forward": 4.74156,
-  "dividend_yield": 0.0042779054,
+  "dividend_yield": 0.0042819763,
   "beta": 0.538,
   "revenue_ttm": 2280384000.0,
   "revenue_growth": 0.149,
@@ -28451,7 +28451,7 @@
   "rating_mean": 2.1875,
   "analysts": 15.0,
   "short_pct_float": 0.0347,
-  "held_institutions": 1.06314,
+  "held_institutions": 1.06279,
   "quarters": [
    {
     "label": "2026-09-30",
@@ -29760,17 +29760,17 @@
  },
  "PGNY": {
   "symbol": "PGNY",
-  "fetched_at": 1798489409.272429,
+  "fetched_at": 1798575398.16298,
   "name": "Progyny, Inc.",
   "sector": "Healthcare",
   "industry": "Healthcare Plans",
   "website": "https://progyny.com",
-  "market_cap": 2808136192.0,
-  "pe_trailing": 34.981194,
-  "pe_forward": 15.877963,
-  "ps": 2.097703,
-  "ev_ebitda": 18.942,
-  "peg": 9.57,
+  "market_cap": 2809646080.0,
+  "pe_trailing": 35.0,
+  "pe_forward": 15.8865,
+  "ps": 2.098831,
+  "ev_ebitda": 18.931,
+  "peg": 9.56,
   "eps_trailing": 1.09,
   "eps_forward": 2.40141,
   "dividend_yield": 0.0,
@@ -29793,7 +29793,7 @@
   "rating_mean": 1.58333,
   "analysts": 12.0,
   "short_pct_float": 0.0863,
-  "held_institutions": 1.13043,
+  "held_institutions": 1.1304001,
   "quarters": [
    {
     "label": "2026-09-30",
@@ -35178,20 +35178,20 @@
  },
  "MSI": {
   "symbol": "MSI",
-  "fetched_at": 1798489400.9711692,
+  "fetched_at": 1798575395.969843,
   "name": "Motorola Solutions, Inc.",
   "sector": "Technology",
   "industry": "Communication Equipment",
   "website": "https://www.motorolasolutions.com",
-  "market_cap": 94357733376.0,
-  "pe_trailing": 45.913918,
-  "pe_forward": 29.19367,
-  "ps": 7.4869266,
-  "ev_ebitda": 28.374,
-  "peg": 4.01,
-  "eps_trailing": 12.43,
+  "market_cap": 94792564736.0,
+  "pe_trailing": 46.19984,
+  "pe_forward": 29.328205,
+  "ps": 7.5214286,
+  "ev_ebitda": 28.423,
+  "peg": 4.02,
+  "eps_trailing": 12.41,
   "eps_forward": 19.5491,
-  "dividend_yield": 0.008510638,
+  "dividend_yield": 0.008494209,
   "beta": 0.825,
   "revenue_ttm": 12602999808.0,
   "revenue_growth": 0.122,
@@ -35208,10 +35208,10 @@
   "target_mean": 563.7,
   "target_high": 670.0,
   "target_low": 476.0,
-  "rating_mean": 2.0,
+  "rating_mean": NaN,
   "analysts": 10.0,
   "short_pct_float": 0.0182,
-  "held_institutions": 0.91120005,
+  "held_institutions": 0.91117996,
   "quarters": [
    {
     "label": "2026-09-30",
@@ -35350,20 +35350,20 @@
  },
  "VNT": {
   "symbol": "VNT",
-  "fetched_at": 1798489417.285889,
+  "fetched_at": 1798575401.6703594,
   "name": "Vontier Corporation",
   "sector": "Technology",
   "industry": "Scientific & Technical Instruments",
   "website": "https://www.vontier.com",
-  "market_cap": 5936824320.0,
-  "pe_trailing": 18.321722,
-  "pe_forward": 11.379459,
-  "ps": 1.9447782,
-  "ev_ebitda": 10.769,
-  "peg": 9.33,
+  "market_cap": 5913583616.0,
+  "pe_trailing": 18.25,
+  "pe_forward": 11.334913,
+  "ps": 1.937165,
+  "ev_ebitda": 10.843,
+  "peg": 9.41,
   "eps_trailing": 2.44,
   "eps_forward": 3.92857,
-  "dividend_yield": 0.0022629555,
+  "dividend_yield": 0.0022431584,
   "beta": 1.021,
   "revenue_ttm": 3052699904.0,
   "revenue_growth": -0.021,
@@ -35383,7 +35383,7 @@
   "rating_mean": 1.90909,
   "analysts": 10.0,
   "short_pct_float": 0.052199997,
-  "held_institutions": 1.13627,
+  "held_institutions": 1.13703,
   "quarters": [
    {
     "label": "2026-09-30",
@@ -35850,20 +35850,20 @@
  },
  "BIP": {
   "symbol": "BIP",
-  "fetched_at": 1797970587.478861,
+  "fetched_at": 1798575392.5947907,
   "name": "Brookfield Infrastructure Partners Inc.",
   "sector": "Utilities",
   "industry": "Utilities - Diversified",
   "website": "https://www.bip.brookfield.com",
-  "market_cap": 54286241792.0,
-  "pe_trailing": 344.35715,
-  "pe_forward": 54.761322,
-  "ps": 2.1170003,
-  "ev_ebitda": 10.598,
-  "peg": 20.94,
+  "market_cap": 57547698176.0,
+  "pe_trailing": 365.04572,
+  "pe_forward": 58.05132,
+  "ps": 2.2441874,
+  "ev_ebitda": 10.74,
+  "peg": 22.37,
   "eps_trailing": 0.14,
   "eps_forward": 0.88036585,
-  "dividend_yield": 0.037528746,
+  "dividend_yield": 0.0351272,
   "beta": 0.921,
   "revenue_ttm": 25642999808.0,
   "revenue_growth": 0.097,
@@ -35877,87 +35877,87 @@
   "total_cash": 3091000064.0,
   "total_debt": 65303998464.0,
   "free_cashflow": 232250000.0,
-  "target_mean": 50.76213,
-  "target_high": 57.598103,
-  "target_low": 40.715828,
+  "target_mean": 50.54406,
+  "target_high": 57.350666,
+  "target_low": 40.540916,
   "rating_mean": 2.0,
   "analysts": 7.0,
   "short_pct_float": NaN,
-  "held_institutions": 0.37974998,
+  "held_institutions": 0.38085997,
   "quarters": [
    {
     "label": "2026-09-30",
-    "revenue": NaN,
+    "revenue": 6556000000.0,
     "gross": 1672000000.0,
     "operating": 1561000000.0,
     "net": 76000000.0,
-    "eps": NaN
+    "eps": -0.04
    },
    {
     "label": "2026-06-30",
-    "revenue": NaN,
+    "revenue": 6482000000.0,
     "gross": 1590000000.0,
     "operating": 1476000000.0,
     "net": 62000000.0,
-    "eps": NaN
+    "eps": -0.07
    },
    {
     "label": "2026-03-31",
-    "revenue": NaN,
+    "revenue": 6301000000.0,
     "gross": 1696000000.0,
     "operating": 1587000000.0,
     "net": 0.0,
-    "eps": NaN
+    "eps": -0.2
    },
    {
     "label": "2025-12-31",
-    "revenue": NaN,
+    "revenue": 6304000000.0,
     "gross": 1803000000.0,
     "operating": 1689000000.0,
     "net": 300000000.0,
-    "eps": NaN
+    "eps": 0.45
    },
    {
     "label": "2025-09-30",
-    "revenue": NaN,
+    "revenue": 5975000000.0,
     "gross": 1559000000.0,
     "operating": 1452000000.0,
     "net": 291000000.0,
-    "eps": NaN
+    "eps": 0.44
    }
   ],
   "years": [
    {
     "label": "2025-12-31",
-    "revenue": NaN,
+    "revenue": 23100000000.0,
     "gross": 6224000000.0,
     "operating": 5798000000.0,
     "net": 771000000.0,
-    "eps": NaN
+    "eps": 0.9
    },
    {
     "label": "2024-12-31",
-    "revenue": NaN,
+    "revenue": 21039000000.0,
     "gross": 5363000000.0,
     "operating": 4958000000.0,
     "net": 351000000.0,
-    "eps": NaN
+    "eps": 0.04
    },
    {
     "label": "2023-12-31",
-    "revenue": NaN,
+    "revenue": 17931000000.0,
     "gross": 4461000000.0,
     "operating": 4048000000.0,
     "net": 367000000.0,
-    "eps": NaN
+    "eps": 0.14
    },
    {
     "label": "2022-12-31",
-    "revenue": NaN,
+    "revenue": 14427000000.0,
     "gross": 3917000000.0,
     "operating": 3484000000.0,
     "net": 341000000.0,
-    "eps": NaN
+    "eps": 0.14
    }
   ],
   "surprises": [
@@ -37218,20 +37218,20 @@
  },
  "REGN": {
   "symbol": "REGN",
-  "fetched_at": 1798489393.1729023,
+  "fetched_at": 1798575391.5187325,
   "name": "Regeneron Pharmaceuticals, Inc.",
   "sector": "Healthcare",
   "industry": "Biotechnology",
   "website": "https://www.regeneron.com",
-  "market_cap": 107954053120.0,
-  "pe_trailing": 23.067198,
-  "pe_forward": 14.284373,
-  "ps": 6.3892508,
-  "ev_ebitda": 17.484,
-  "peg": 7.5,
+  "market_cap": 109030932480.0,
+  "pe_trailing": 23.297302,
+  "pe_forward": 14.461406,
+  "ps": 6.452986,
+  "ev_ebitda": 17.315,
+  "peg": 7.43,
   "eps_trailing": 45.24,
   "eps_forward": 72.88157,
-  "dividend_yield": 0.0035254548,
+  "dividend_yield": 0.0035576923,
   "beta": 0.082,
   "revenue_ttm": 16896199680.0,
   "revenue_growth": 0.363,
@@ -37251,7 +37251,7 @@
   "rating_mean": 1.7931,
   "analysts": 27.0,
   "short_pct_float": 0.026300002,
-  "held_institutions": 0.92004997,
+  "held_institutions": 0.92003,
   "quarters": [
    {
     "label": "2026-09-30",
@@ -37906,20 +37906,20 @@
  },
  "MCK": {
   "symbol": "MCK",
-  "fetched_at": 1798489398.695324,
+  "fetched_at": 1798575397.0757387,
   "name": "McKesson Corporation",
   "sector": "Healthcare",
   "industry": "Medical Distribution",
   "website": "https://www.mckesson.com",
-  "market_cap": 126647885824.0,
-  "pe_trailing": 28.580772,
-  "pe_forward": 20.872143,
-  "ps": 0.30241382,
-  "ev_ebitda": 18.322,
+  "market_cap": 127819177984.0,
+  "pe_trailing": 28.8451,
+  "pe_forward": 21.065178,
+  "ps": 0.30521065,
+  "ev_ebitda": 18.412,
   "peg": 1.45,
   "eps_trailing": 38.38,
   "eps_forward": 52.55474,
-  "dividend_yield": 0.003111103,
+  "dividend_yield": 0.0030951297,
   "beta": 0.257,
   "revenue_ttm": 418790014976.0,
   "revenue_growth": 0.076,
@@ -37939,7 +37939,7 @@
   "rating_mean": 1.5625,
   "analysts": 14.0,
   "short_pct_float": 0.019199999,
-  "held_institutions": 0.91441,
+  "held_institutions": 0.91440004,
   "quarters": [
    {
     "label": "2026-09-30",
@@ -39729,20 +39729,20 @@
  },
  "WMG": {
   "symbol": "WMG",
-  "fetched_at": 1798489407.7297297,
+  "fetched_at": 1798575419.1323352,
   "name": "Warner Music Group Corp.",
   "sector": "Communication Services",
   "industry": "Entertainment",
   "website": "https://www.wmg.com",
-  "market_cap": 18005596160.0,
-  "pe_trailing": 24.804419,
-  "pe_forward": 17.357359,
-  "ps": 2.4210832,
-  "ev_ebitda": 13.304,
+  "market_cap": 17687306240.0,
+  "pe_trailing": 24.365942,
+  "pe_forward": 17.050526,
+  "ps": 2.378285,
+  "ev_ebitda": 13.177,
   "peg": 1.3,
   "eps_trailing": 1.38,
   "eps_forward": 1.97208,
-  "dividend_yield": 0.022054557,
+  "dividend_yield": 0.022320118,
   "beta": 1.283,
   "revenue_ttm": 7437000192.0,
   "revenue_growth": 0.071,
@@ -39762,7 +39762,7 @@
   "rating_mean": 1.52941,
   "analysts": 17.0,
   "short_pct_float": 0.054,
-  "held_institutions": 1.08789,
+  "held_institutions": 1.08794,
   "quarters": [
    {
     "label": "2026-09-30",
@@ -40073,17 +40073,17 @@
  },
  "CRTO": {
   "symbol": "CRTO",
-  "fetched_at": 1798489399.7585416,
+  "fetched_at": 1798575404.9170935,
   "name": "Criteo S.A.",
   "sector": "Communication Services",
   "industry": "Advertising Agencies",
   "website": "https://www.criteo.com",
-  "market_cap": 1307333248.0,
-  "pe_trailing": 19.224638,
-  "pe_forward": 7.2411556,
-  "ps": 0.722179,
-  "ev_ebitda": 5.044,
-  "peg": 2.77,
+  "market_cap": 1308072448.0,
+  "pe_trailing": 19.235508,
+  "pe_forward": 7.2452497,
+  "ps": 0.72258735,
+  "ev_ebitda": 5.023,
+  "peg": 2.76,
   "eps_trailing": 1.38,
   "eps_forward": 3.66378,
   "dividend_yield": 0.0,
@@ -40893,17 +40893,17 @@
  },
  "CPAY": {
   "symbol": "CPAY",
-  "fetched_at": 1797884223.104216,
+  "fetched_at": 1798575411.14122,
   "name": "Corpay, Inc.",
   "sector": "Technology",
   "industry": "Software - Infrastructure",
   "website": "https://www.corpay.com",
-  "market_cap": 29419364352.0,
-  "pe_trailing": 25.282022,
-  "pe_forward": 14.444466,
-  "ps": 5.625168,
-  "ev_ebitda": 13.076,
-  "peg": 1.89,
+  "market_cap": 30000867328.0,
+  "pe_trailing": 25.781748,
+  "pe_forward": 14.729976,
+  "ps": 5.736355,
+  "ev_ebitda": 13.047,
+  "peg": 1.92,
   "eps_trailing": 18.19,
   "eps_forward": 31.8378,
   "dividend_yield": 0.0,
@@ -40920,53 +40920,53 @@
   "total_cash": 3123687936.0,
   "total_debt": 11378806784.0,
   "free_cashflow": 1995098624.0,
-  "target_mean": 512.8889,
+  "target_mean": 515.94446,
   "target_high": 586.0,
   "target_low": 460.0,
   "rating_mean": 1.63158,
   "analysts": 18.0,
-  "short_pct_float": 0.059,
-  "held_institutions": 1.019,
+  "short_pct_float": 0.0585,
+  "held_institutions": 1.01936,
   "quarters": [
    {
     "label": "2026-09-30",
-    "revenue": NaN,
+    "revenue": 1381931000.0,
     "gross": 1083826000.0,
     "operating": 618249000.0,
     "net": 378422000.0,
-    "eps": NaN
+    "eps": 5.66
    },
    {
     "label": "2026-06-30",
-    "revenue": NaN,
+    "revenue": 1338809000.0,
     "gross": 1063644000.0,
     "operating": 471175000.0,
     "net": 248307000.0,
-    "eps": NaN
+    "eps": 3.7
    },
    {
     "label": "2026-03-31",
-    "revenue": NaN,
+    "revenue": 1260987000.0,
     "gross": 988925000.0,
     "operating": 514742000.0,
     "net": 350066000.0,
-    "eps": NaN
+    "eps": 5.07
    },
    {
     "label": "2025-12-31",
-    "revenue": NaN,
+    "revenue": 1248226000.0,
     "gross": 988171000.0,
     "operating": 522213000.0,
     "net": 264484000.0,
-    "eps": NaN
+    "eps": 3.75
    },
    {
     "label": "2025-09-30",
-    "revenue": NaN,
+    "revenue": 1172480000.0,
     "gross": 923719000.0,
     "operating": 534291000.0,
     "net": 277941000.0,
-    "eps": NaN
+    "eps": 3.91
    },
    {
     "label": "2025-06-30",
@@ -40980,35 +40980,35 @@
   "years": [
    {
     "label": "2025-12-31",
-    "revenue": NaN,
+    "revenue": 4528403000.0,
     "gross": 3559226000.0,
     "operating": 1951847000.0,
     "net": 1069826000.0,
-    "eps": NaN
+    "eps": 15.03
    },
    {
     "label": "2024-12-31",
-    "revenue": NaN,
+    "revenue": 3974589000.0,
     "gross": 3105504000.0,
     "operating": 1755847000.0,
     "net": 1003746000.0,
-    "eps": NaN
+    "eps": 13.97
    },
    {
     "label": "2023-12-31",
-    "revenue": NaN,
+    "revenue": 3757719000.0,
     "gross": 2937811000.0,
     "operating": 1656873000.0,
     "net": 981890000.0,
-    "eps": NaN
+    "eps": 13.2
    },
    {
     "label": "2022-12-31",
-    "revenue": NaN,
+    "revenue": 3427129000.0,
     "gross": 2662422000.0,
     "operating": 1446641000.0,
     "net": 954327000.0,
-    "eps": NaN
+    "eps": 12.42
    }
   ],
   "surprises": [
@@ -41545,20 +41545,20 @@
  },
  "LNG": {
   "symbol": "LNG",
-  "fetched_at": 1798489406.1674688,
+  "fetched_at": 1798575409.5616953,
   "name": "Cheniere Energy, Inc.",
   "sector": "Energy",
   "industry": "Oil & Gas Midstream",
   "website": "https://www.cheniere.com",
-  "market_cap": 64001593344.0,
-  "pe_trailing": 21.948181,
-  "pe_forward": 13.623675,
-  "ps": 2.8229356,
-  "ev_ebitda": 12.008,
+  "market_cap": 64920514560.0,
+  "pe_trailing": 22.263308,
+  "pe_forward": 13.81928,
+  "ps": 2.8634667,
+  "ev_ebitda": 11.997,
   "peg": 0.65,
   "eps_trailing": 14.28,
   "eps_forward": 23.00554,
-  "dividend_yield": 0.007279084,
+  "dividend_yield": 0.0072892793,
   "beta": 0.031,
   "revenue_ttm": 22671998976.0,
   "revenue_growth": 0.399,
@@ -41572,13 +41572,13 @@
   "total_cash": 1676999936.0,
   "total_debt": 27686000640.0,
   "free_cashflow": 1797750016.0,
-  "target_mean": 344.3,
+  "target_mean": 343.9,
   "target_high": 375.0,
   "target_low": 275.0,
   "rating_mean": 1.59091,
   "analysts": 20.0,
   "short_pct_float": 0.023,
-  "held_institutions": 0.94544,
+  "held_institutions": 0.94541,
   "quarters": [
    {
     "label": "2026-09-30",
@@ -41717,20 +41717,20 @@
  },
  "BAH": {
   "symbol": "BAH",
-  "fetched_at": 1798489415.60886,
+  "fetched_at": 1798575403.2944593,
   "name": "Booz Allen Hamilton Holding Corporation",
   "sector": "Industrials",
   "industry": "Consulting Services",
   "website": "https://www.boozallen.com",
-  "market_cap": 12828061696.0,
-  "pe_trailing": 16.79503,
-  "pe_forward": 16.020262,
-  "ps": 1.1682053,
-  "ev_ebitda": 13.924,
-  "peg": 1.95,
+  "market_cap": 12860084224.0,
+  "pe_trailing": 16.836956,
+  "pe_forward": 16.060253,
+  "ps": 1.1711214,
+  "ev_ebitda": 13.996,
+  "peg": 1.97,
   "eps_trailing": 6.44,
   "eps_forward": 6.75145,
-  "dividend_yield": 0.021647848,
+  "dividend_yield": 0.021497406,
   "beta": 0.285,
   "revenue_ttm": 10981000192.0,
   "revenue_growth": -0.039,
@@ -41750,7 +41750,7 @@
   "rating_mean": 2.5625,
   "analysts": 14.0,
   "short_pct_float": 0.0802,
-  "held_institutions": 1.0284,
+  "held_institutions": 1.02797,
   "quarters": [
    {
     "label": "2026-09-30",
@@ -41883,6 +41883,522 @@
     "estimate": 1.61,
     "actual": 1.61,
     "surprise_pct": -0.0027
+   }
+  ],
+  "error": ""
+ },
+ "RLAY": {
+  "symbol": "RLAY",
+  "fetched_at": 1798575394.7324214,
+  "name": "Relay Therapeutics, Inc.",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "website": "https://www.relaytx.com",
+  "market_cap": 5610160640.0,
+  "pe_trailing": NaN,
+  "pe_forward": -16.369452,
+  "ps": 542.0445,
+  "ev_ebitda": -15.121,
+  "peg": NaN,
+  "eps_trailing": -1.5,
+  "eps_forward": -1.55106,
+  "dividend_yield": 0.0,
+  "beta": 1.708,
+  "revenue_ttm": 10350000.0,
+  "revenue_growth": NaN,
+  "earnings_growth": NaN,
+  "gross_margin": 0.0,
+  "operating_margin": -30.511011,
+  "profit_margin": 0.0,
+  "roe": -0.41162,
+  "debt_to_equity": 3.3,
+  "current_ratio": 14.62,
+  "total_cash": 848641984.0,
+  "total_debt": 27030000.0,
+  "free_cashflow": -114642128.0,
+  "target_mean": 32.91667,
+  "target_high": 53.0,
+  "target_low": 26.0,
+  "rating_mean": 1.25,
+  "analysts": 12.0,
+  "short_pct_float": 0.2459,
+  "held_institutions": 1.18069,
+  "quarters": [
+   {
+    "label": "2026-09-30",
+    "revenue": 0.0,
+    "gross": NaN,
+    "operating": -90245000.0,
+    "net": -81745000.0,
+    "eps": -0.37
+   },
+   {
+    "label": "2026-06-30",
+    "revenue": 350000.0,
+    "gross": NaN,
+    "operating": -90824000.0,
+    "net": -83707000.0,
+    "eps": -0.41
+   },
+   {
+    "label": "2026-03-31",
+    "revenue": 3000000.0,
+    "gross": NaN,
+    "operating": -78590000.0,
+    "net": -73291000.0,
+    "eps": -0.41
+   },
+   {
+    "label": "2025-12-31",
+    "revenue": 7000000.0,
+    "gross": NaN,
+    "operating": -60630000.0,
+    "net": -54890000.0,
+    "eps": -0.32
+   },
+   {
+    "label": "2025-09-30",
+    "revenue": 0.0,
+    "gross": NaN,
+    "operating": -80391000.0,
+    "net": -74149000.0,
+    "eps": -0.43
+   },
+   {
+    "label": "2025-06-30",
+    "revenue": NaN,
+    "gross": NaN,
+    "operating": NaN,
+    "net": NaN,
+    "eps": NaN
+   }
+  ],
+  "years": [
+   {
+    "label": "2025-12-31",
+    "revenue": 15355000.0,
+    "gross": NaN,
+    "operating": -302738000.0,
+    "net": -276479000.0,
+    "eps": -1.61
+   },
+   {
+    "label": "2024-12-31",
+    "revenue": 10007000.0,
+    "gross": NaN,
+    "operating": -385674000.0,
+    "net": -337708000.0,
+    "eps": -2.36
+   },
+   {
+    "label": "2023-12-31",
+    "revenue": 25546000.0,
+    "gross": NaN,
+    "operating": -379422000.0,
+    "net": -341973000.0,
+    "eps": -2.79
+   },
+   {
+    "label": "2022-12-31",
+    "revenue": 1381000.0,
+    "gross": NaN,
+    "operating": -310952000.0,
+    "net": -290509000.0,
+    "eps": -2.59
+   }
+  ],
+  "surprises": [
+   {
+    "when": "2027-02-25",
+    "estimate": -0.35,
+    "actual": NaN,
+    "surprise_pct": NaN
+   },
+   {
+    "when": "2026-11-04",
+    "estimate": -0.4,
+    "actual": -0.37,
+    "surprise_pct": 0.07769999999999999
+   },
+   {
+    "when": "2026-08-06",
+    "estimate": -0.39,
+    "actual": -0.41,
+    "surprise_pct": -0.043899999999999995
+   },
+   {
+    "when": "2026-05-05",
+    "estimate": -0.36,
+    "actual": -0.41,
+    "surprise_pct": -0.1501
+   },
+   {
+    "when": "2026-02-26",
+    "estimate": -0.4,
+    "actual": -0.31,
+    "surprise_pct": 0.2169
+   },
+   {
+    "when": "2025-11-06",
+    "estimate": -0.42,
+    "actual": -0.43,
+    "surprise_pct": -0.0275
+   },
+   {
+    "when": "2025-08-07",
+    "estimate": -0.47,
+    "actual": -0.41,
+    "surprise_pct": 0.1295
+   },
+   {
+    "when": "2025-05-05",
+    "estimate": -0.48,
+    "actual": -0.46,
+    "surprise_pct": 0.040999999999999995
+   }
+  ],
+  "error": ""
+ },
+ "TPC": {
+  "symbol": "TPC",
+  "fetched_at": 1798575399.3026807,
+  "name": "Tutor Perini Corporation",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "website": "https://tutorperini.com",
+  "market_cap": 5437992960.0,
+  "pe_trailing": 39.298477,
+  "pe_forward": 15.860994,
+  "ps": 0.86950487,
+  "ev_ebitda": 11.308,
+  "peg": 5.89,
+  "eps_trailing": 2.63,
+  "eps_forward": 6.5163,
+  "dividend_yield": 0.0026034135,
+  "beta": 2.04,
+  "revenue_ttm": 6254126080.0,
+  "revenue_growth": 0.215,
+  "earnings_growth": 4.665,
+  "gross_margin": 0.117539994,
+  "operating_margin": 0.0621,
+  "profit_margin": 0.02254,
+  "roe": 0.14905,
+  "debt_to_equity": 34.672,
+  "current_ratio": 1.272,
+  "total_cash": 1111048960.0,
+  "total_debt": 476713984.0,
+  "free_cashflow": 590061120.0,
+  "target_mean": 118.0,
+  "target_high": 125.0,
+  "target_low": 107.0,
+  "rating_mean": NaN,
+  "analysts": 4.0,
+  "short_pct_float": 0.0469,
+  "held_institutions": 0.91814005,
+  "quarters": [
+   {
+    "label": "2026-09-30",
+    "revenue": 1720256000.0,
+    "gross": 221462000.0,
+    "operating": 125419000.0,
+    "net": 20701000.0,
+    "eps": 0.39
+   },
+   {
+    "label": "2026-06-30",
+    "revenue": 1637047000.0,
+    "gross": 211278000.0,
+    "operating": 117735000.0,
+    "net": 65742000.0,
+    "eps": 1.23
+   },
+   {
+    "label": "2026-03-31",
+    "revenue": 1389458000.0,
+    "gross": 154633000.0,
+    "operating": 59182000.0,
+    "net": 25696000.0,
+    "eps": 0.48
+   },
+   {
+    "label": "2025-12-31",
+    "revenue": 1507365000.0,
+    "gross": 147724000.0,
+    "operating": 50112000.0,
+    "net": 28837000.0,
+    "eps": 0.54
+   },
+   {
+    "label": "2025-09-30",
+    "revenue": 1415360000.0,
+    "gross": 169395000.0,
+    "operating": 40094000.0,
+    "net": 3631000.0,
+    "eps": 0.07
+   },
+   {
+    "label": "2025-06-30",
+    "revenue": NaN,
+    "gross": NaN,
+    "operating": NaN,
+    "net": NaN,
+    "eps": NaN
+   }
+  ],
+  "years": [
+   {
+    "label": "2025-12-31",
+    "revenue": 5543039000.0,
+    "gross": 647515000.0,
+    "operating": 231961000.0,
+    "net": 80440000.0,
+    "eps": 1.51
+   },
+   {
+    "label": "2024-12-31",
+    "revenue": 4326922000.0,
+    "gross": 197038000.0,
+    "operating": -103753000.0,
+    "net": -163721000.0,
+    "eps": -3.13
+   },
+   {
+    "label": "2023-12-31",
+    "revenue": 3880227000.0,
+    "gross": 140624000.0,
+    "operating": -114597000.0,
+    "net": -171155000.0,
+    "eps": -3.3
+   },
+   {
+    "label": "2022-12-31",
+    "revenue": 3790755000.0,
+    "gross": 29612000.0,
+    "operating": -204764000.0,
+    "net": -210009000.0,
+    "eps": -4.09
+   }
+  ],
+  "surprises": [
+   {
+    "when": "2027-02-24",
+    "estimate": 1.37,
+    "actual": NaN,
+    "surprise_pct": NaN
+   },
+   {
+    "when": "2026-11-03",
+    "estimate": 1.34,
+    "actual": 1.83,
+    "surprise_pct": 0.3657
+   },
+   {
+    "when": "2026-08-05",
+    "estimate": 1.26,
+    "actual": 1.74,
+    "surprise_pct": 0.3757
+   },
+   {
+    "when": "2026-05-06",
+    "estimate": 0.96,
+    "actual": 1.03,
+    "surprise_pct": 0.0782
+   },
+   {
+    "when": "2026-02-26",
+    "estimate": 0.92,
+    "actual": 0.54,
+    "surprise_pct": -0.4129
+   },
+   {
+    "when": "2025-11-05",
+    "estimate": 0.89,
+    "actual": 1.15,
+    "surprise_pct": 0.28600000000000003
+   },
+   {
+    "when": "2025-08-06",
+    "estimate": 0.34,
+    "actual": 0.38,
+    "surprise_pct": 0.124
+   },
+   {
+    "when": "2025-05-07",
+    "estimate": 0.09,
+    "actual": 0.53,
+    "surprise_pct": 4.8987
+   }
+  ],
+  "error": ""
+ },
+ "CCI": {
+  "symbol": "CCI",
+  "fetched_at": 1798575414.6153088,
+  "name": "Crown Castle Inc.",
+  "sector": "Real Estate",
+  "industry": "REIT - Specialty",
+  "website": "https://www.crowncastle.com",
+  "market_cap": 38723043328.0,
+  "pe_trailing": 36.5502,
+  "pe_forward": 30.889381,
+  "ps": 9.481647,
+  "ev_ebitda": 23.379,
+  "peg": 30.23,
+  "eps_trailing": 2.49,
+  "eps_forward": 2.94632,
+  "dividend_yield": 0.04628117,
+  "beta": 0.909,
+  "revenue_ttm": 4084000000.0,
+  "revenue_growth": -0.072,
+  "earnings_growth": -0.105,
+  "gross_margin": 0.73678,
+  "operating_margin": 0.47821,
+  "profit_margin": 0.20127001,
+  "roe": NaN,
+  "debt_to_equity": NaN,
+  "current_ratio": 0.231,
+  "total_cash": 133000000.0,
+  "total_debt": 22922000384.0,
+  "free_cashflow": 981000000.0,
+  "target_mean": 94.83636,
+  "target_high": 120.0,
+  "target_low": 80.0,
+  "rating_mean": 2.17391,
+  "analysts": 22.0,
+  "short_pct_float": 0.0307,
+  "held_institutions": 0.99605006,
+  "quarters": [
+   {
+    "label": "2026-09-30",
+    "revenue": 995000000.0,
+    "gross": 734000000.0,
+    "operating": 472000000.0,
+    "net": 283000000.0,
+    "eps": 0.67
+   },
+   {
+    "label": "2026-06-30",
+    "revenue": 1008000000.0,
+    "gross": 740000000.0,
+    "operating": 472000000.0,
+    "net": 94000000.0,
+    "eps": 0.22
+   },
+   {
+    "label": "2026-03-31",
+    "revenue": 1010000000.0,
+    "gross": 744000000.0,
+    "operating": 482000000.0,
+    "net": 151000000.0,
+    "eps": 0.34
+   },
+   {
+    "label": "2025-12-31",
+    "revenue": 1071000000.0,
+    "gross": 791000000.0,
+    "operating": 527000000.0,
+    "net": 294000000.0,
+    "eps": 0.67
+   },
+   {
+    "label": "2025-09-30",
+    "revenue": 1072000000.0,
+    "gross": 792000000.0,
+    "operating": 528000000.0,
+    "net": 323000000.0,
+    "eps": 0.74
+   },
+   {
+    "label": "2025-06-30",
+    "revenue": NaN,
+    "gross": NaN,
+    "operating": NaN,
+    "net": NaN,
+    "eps": NaN
+   }
+  ],
+  "years": [
+   {
+    "label": "2025-12-31",
+    "revenue": 4264000000.0,
+    "gross": 3159000000.0,
+    "operating": 2086000000.0,
+    "net": 444000000.0,
+    "eps": 1.01
+   },
+   {
+    "label": "2024-12-31",
+    "revenue": 4460000000.0,
+    "gross": 3370000000.0,
+    "operating": 2199000000.0,
+    "net": -3903000000.0,
+    "eps": -8.98
+   },
+   {
+    "label": "2023-12-31",
+    "revenue": 4734000000.0,
+    "gross": 3469000000.0,
+    "operating": 2180000000.0,
+    "net": 1502000000.0,
+    "eps": 3.46
+   },
+   {
+    "label": "2022-12-31",
+    "revenue": 6986000000.0,
+    "gross": 4918000000.0,
+    "operating": 2433000000.0,
+    "net": 1675000000.0,
+    "eps": 3.86
+   }
+  ],
+  "surprises": [
+   {
+    "when": "2027-02-03",
+    "estimate": 0.71,
+    "actual": NaN,
+    "surprise_pct": NaN
+   },
+   {
+    "when": "2026-10-21",
+    "estimate": 0.69,
+    "actual": 0.67,
+    "surprise_pct": -0.023
+   },
+   {
+    "when": "2026-07-22",
+    "estimate": 0.51,
+    "actual": 0.69,
+    "surprise_pct": 0.36090000000000005
+   },
+   {
+    "when": "2026-04-22",
+    "estimate": 0.47,
+    "actual": 0.5,
+    "surprise_pct": 0.061799999999999994
+   },
+   {
+    "when": "2026-02-04",
+    "estimate": 0.58,
+    "actual": 0.63,
+    "surprise_pct": 0.0883
+   },
+   {
+    "when": "2025-10-22",
+    "estimate": 0.51,
+    "actual": 0.64,
+    "surprise_pct": 0.2458
+   },
+   {
+    "when": "2025-07-23",
+    "estimate": 0.51,
+    "actual": 0.61,
+    "surprise_pct": 0.1956
+   },
+   {
+    "when": "2025-04-30",
+    "estimate": -0.05,
+    "actual": 0.65,
+    "surprise_pct": 14.853399999999999
    }
   ],
   "error": ""
